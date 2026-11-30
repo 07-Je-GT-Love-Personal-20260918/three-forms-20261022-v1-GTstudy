@@ -45,6 +45,8 @@
   function renderPageText() {
     const raw = indexPages[page - 1];
     const text = get('courseText');
+    text.dataset.scriptureSearch = activeTerm;
+    document.dispatchEvent(new CustomEvent('gt:scripture-content',{detail:text}));
     text.replaceChildren();
     if (!raw) {
       text.textContent = '本页无可提取文字。可打开 PDF 查看原页。';
@@ -55,8 +57,10 @@
       return;
     }
     let start = 0;
+    const scripture = globalThis.GTScriptureReferences?.parse(raw) ?? [];
     const uncapitalized = raw.toLowerCase();
-    for (let at = uncapitalized.indexOf(activeTerm); at >= start; at = uncapitalized.indexOf(activeTerm, start)) {
+    for (let at = uncapitalized.indexOf(activeTerm); at !== -1; at = uncapitalized.indexOf(activeTerm, at + activeTerm.length)) {
+      if (scripture.some(cite => cite.index < at + activeTerm.length && cite.end > at)) continue;
       text.append(raw.slice(start, at));
       const mark = document.createElement('mark');
       start = at + activeTerm.length;

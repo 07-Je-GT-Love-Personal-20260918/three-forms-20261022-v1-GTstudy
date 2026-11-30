@@ -1,0 +1,26 @@
+.lab-flow{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:20px 0}
+.lab-flow a{display:flex;align-items:center;gap:9px;height:100%;padding:12px;border-radius:14px;border:1px solid var(--line);background:var(--soft);text-decoration:none}
+.lab-flow b{display:grid;place-items:center;flex:none;width:32px;height:32px;border-radius:50%;background:var(--mark-blue);color:var(--ink);font-size:13px}
+.lab-flow li:nth-child(2) b{background:var(--mark-gold)}
+.lab-flow li:nth-child(3) b{background:var(--mark-teal)}
+.lab-flow li:nth-child(4) b{background:var(--mark-rose)}
+.lab-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.lab-card{padding:clamp(15px,3vw,30px);border:1px solid var(--line);border-radius:20px;background:var(--paper);min-width:0;scroll-margin-top:92px}
+.lab-card h3{margin:0 0 10px;font-size:clamp(19px,3vw,26px)}
+.lab-card .lab-core{padding:12px;border-inline-start:4px solid var(--accent);border-radius:9px;background:var(--soft)}
+.lab-card details{margin-top:12px;padding:8px 10px;background:var(--bg);border-radius:10px}
+.lab-card summary{display:block!important;color:var(--accent);cursor:pointer;font-weight:730}
+.lab-card summary::after{float:right;margin-inline-start:8px}
+.archive-card{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(12px,3vw,28px);padding:clamp(12px,3vw,26px);margin:22px 0;border:1px solid var(--line);border-radius:20px;background:var(--paper);align-items:center}
+.archive-card figure{margin:0;min-width:0}
+.archive-card img{display:block;width:100%;height:auto;border-radius:14px}
+.archive-card figcaption{font-size:12px;line-height:1.5;color:var(--muted);margin-top:5px}
+.atlas-dates{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,118px),1fr));gap:7px;margin-top:14px}
+.atlas-dates button{border-radius:10px;font-size:13px;text-align:left;min-width:0}
+.atlas-dates button span{display:block;color:var(--muted);font-size:11px}
+.atlas-dates button[aria-pressed=true]{background:var(--mark-gold);border-color:var(--gold)}
+.geo-pin[data-kind=belgic]{--pin:#a65142}.geo-pin[data-kind=heidelberg]{--pin:#187b65}.geo-pin[data-kind=dort]{--pin:#356991}.geo-pin[data-kind=network]{--pin:#8e6633}
+.geo-pin span{background:var(--pin,#a65142)}
+.geo-pin[aria-pressed=true] span{background:var(--pin,#187b65)}
+@media(max-width:800px){.lab-flow{grid-template-columns:repeat(2,minmax(0,1fr))}.archive-card,.lab-grid{grid-template-columns:1fr}}
+@media(max-width:360px){.lab-flow{grid-template-columns:1fr}}
