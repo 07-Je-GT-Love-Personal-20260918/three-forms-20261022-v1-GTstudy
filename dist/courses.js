@@ -98,6 +98,7 @@
         get('courseHits').replaceChildren();
         get('moreHits').hidden = true;
         renderChapters(selected);
+        document.dispatchEvent(new CustomEvent("gt:course-map",{detail:selected}));
       }
       book = selected;
       page = number;

@@ -26,9 +26,16 @@
     const main = toc.querySelector('.toc-groups');
     for (const [title, root, ranges] of groups) {
       const entries = [...document.querySelectorAll('#' + root + ' .entry')];
-      const parts = ranges.map(([label, start, end]) => summary(label, entries.slice(start - 1, end).map(
-        entry => jump(entry.id, entry.querySelector('.num').textContent + ' · ' + entry.querySelector('summary b').textContent)
-      )));
+      const parts = ranges.map(([label,start,end]) => summary(label,entries.slice(start-1,end).map(entry=>{
+        const title=entry.querySelector('.num').textContent+' · '+entry.querySelector('summary b').textContent;
+        const questions=[...entry.querySelectorAll('.question')];
+        if (!questions.length) return jump(entry.id,title);
+        return summary(title,[jump(entry.id,'主日导读'),...questions.map((question,i)=>{
+          const number=question.querySelector('.pill')?.textContent.match(/[0-9]+/)?.[0];
+          question.id=entry.id+'-question-'+(number||i+1);
+          return jump(question.id,'第 '+(number||i+1)+' 问 · '+question.querySelector('h4').textContent);
+        })]);
+      })));
       main.append(summary(title, parts));
     }
     const dort = [...document.querySelectorAll('.dort-head')].map(part => {
@@ -95,8 +102,11 @@
   for (const button of toc.querySelectorAll('[data-toc-level]')) {
     button.addEventListener('click', () => {
       const openLevel = Number(button.dataset.tocLevel);
+      toc.querySelectorAll('[data-toc-level]').forEach(item=>item.setAttribute('aria-pressed',String(item===button)));
       for (const group of toc.querySelectorAll('details')) {
-        group.open = group.parentElement.closest('details') ? openLevel > 1 : openLevel > 0;
+        let level=1;
+        for (let parent=group.parentElement.closest('details');parent;parent=parent.parentElement.closest('details')) level++;
+        group.open = level<=openLevel;
       }
     });
   }
