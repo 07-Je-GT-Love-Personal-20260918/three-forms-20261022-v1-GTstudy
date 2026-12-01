@@ -1,12 +1,12 @@
 # 归属于基督 · 三项联合信条研读
 
-**主题：三项联合信条｜时间：2026-12-01（Asia/Taipei）｜版本：v1.6.0｜标识：三项联合信条-20261201-v1.6.0-GTstudy**
+**主题：三项联合信条｜时间：2026-12-01（Asia/Taipei）｜版本：v1.7.0｜标识：三项联合信条-20261201-v1.7.0-GTstudy**
 
 ## 公开访问
 
 - GitHub Pages：https://07-je-gt-love-personal-20260918.github.io/three-forms-20261022-v1-GTstudy/
-- Surge：https://three-forms-20261201-v160-gtstudy.surge.sh
-- Vercel：https://three-forms-20261201-v160-gtstudy.vercel.app
+- Surge：https://three-forms-20261201-v170-gtstudy.surge.sh
+- Vercel：https://three-forms-20261201-v170-gtstudy.vercel.app
 - 源码：https://github.com/07-Je-GT-Love-Personal-20260918/three-forms-20261022-v1-GTstudy
 
 ## 内容与范围
@@ -30,7 +30,7 @@ python build.py
 python -m http.server 8765 --directory dist
 ```
 
-修改 `build.py` 后重新生成 `dist/study.json`；页面结构为 `dist/index.html`，样式为 `dist/style.css`，交互为 `dist/app.js`。
+修改 `build.py` 后重新生成 `dist/study.json`；研读首页为 `dist/index.html`，正文为 `dist/study.html`。新版共用样式为 `dist/design-v170.css`，路线切换为 `dist/reader-path.js`，逐条导读仍由 `dist/app.js` 加载。旧首页的章节锚点自动跳转到正文。
 
 ## 发布与恢复
 
@@ -38,7 +38,7 @@ python -m http.server 8765 --directory dist
 - Vercel：本版通过已登录的CLI将dist发布至生产环境。旧域名可在本目录运行 `vercel deploy dist --prod --yes --scope abners-projects-6f97a189` 更新；本版公开域名的发布流程见下方 v1.2.0 更新记录。本版没有承诺或配置Vercel Git自动部署。
 - Surge：使用已有登录会话运行 `surge ./dist three-forms-20261201-v160-gtstudy.surge.sh`。后续版本可更换域名版本号。
 - 密钥、密码及登录状态由各平台的登录机制管理。
-- 恢复：切换到版本标签 `v1.0.0-20261022`，检查后重新部署dist。当前版本恢复标签为 `v1.6.0-20261201`，上一版为 `v1.5.0-20261130`。版本更新时修改README、网页版本标记并新增标签。
+- 恢复：切换到版本标签 `v1.0.0-20261022`，检查后重新部署dist。本版恢复标签为 `v1.7.0-20261201`。更新前快照保留在 `v1.6.0-20261201`，旧版 Surge 与 Vercel 域名的版本号为 `v160`。版本更新时修改README、网页版本标记并新增标签。
 
 ## v1.1 使用方法与维护
 
@@ -52,6 +52,13 @@ python -m http.server 8765 --directory dist
 - 保留原有三个访问地址，避免书签失效；URL里的20261022/v1为项目创建标识，页面内标识和Git标签表达当前发布版本。
 
 ## 更新记录
+
+### v1.7.0 · 2026-12-01
+
+- 从现有 GTstudy v1.6.0 重做首页和研读顺序。四条路线依次为圣经主线、三份信条、历史与地图、原典与复习。“全部”保留连续阅读方式。
+- 多级目录按学习路线组织，教义章节按主日、条文和问答继续展开。旧链接、旧笔记的定位和六份指定网站原页入口保持可用。
+- 使用近白底、墨蓝标题和四类路线色，统一首页、正文、指定网站专题及讲义的导航。原典及版本说明放在各页末尾。
+- 首页只请求静态图文及轻量导航脚本。正文记忆地图展开时才生成节点，在线地图和经文在点击后加载。支持浏览器前进、后退和减少动态设置。
 
 ### v1.6.0 · 2026-12-01
 

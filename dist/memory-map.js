@@ -126,7 +126,26 @@
       host=document.createElement('div');
       host.className='gt-memory-map';
       host.id=id;
-      (section.querySelector(':scope > .section-head,:scope > h2') || section.firstElementChild).after(host);
+      const anchor=section.querySelector(':scope > .flow,:scope > .table-wrap') ||
+        section.querySelector(':scope > .scope-links') ||
+        section.querySelector(':scope > .section-head,:scope > h2') || section.firstElementChild;
+      if (document.body.classList.contains('reader-layout')) {
+        const fold=document.createElement('details');
+        fold.className='memory-fold';
+        const caption=document.createElement('summary');
+        caption.textContent='展开记忆地图 · '+rows.length+' 个节点';
+        fold.append(caption, host);
+        function render() {
+          if (!fold.open) return;
+          draw(host,rows);
+          caption.textContent='记忆地图 · '+rows.length+' 个节点';
+          fold.removeEventListener('toggle',render);
+        }
+        fold.addEventListener('toggle',render);
+        anchor.after(fold);
+        return;
+      }
+      anchor.after(host);
     }
     draw(host,rows);
   }

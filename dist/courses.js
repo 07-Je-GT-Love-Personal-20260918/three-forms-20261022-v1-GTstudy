@@ -119,7 +119,7 @@
       get('originalPdf').href = root + book.key + '.pdf#page=' + page;
       const guide = chapter?.anchors[0];
       get('returnGuide').hidden = !guide;
-      get('returnGuide').href = guide ? './#' + guide : './';
+      get('returnGuide').href = guide ? 'study.html#' + guide : './';
       renderPageText();
       renderBookmark();
       get('courseStatus').textContent = '';
