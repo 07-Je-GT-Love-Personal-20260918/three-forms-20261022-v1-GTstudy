@@ -23,3 +23,13 @@ button.scripture-close{font-size:22px;line-height:1;width:40px;height:40px;paddi
 .scripture-pop iframe{height:clamp(90px,min(48dvh,calc(var(--verse-room,620px) - 137px)),460px)}
 .scripture-pop{grid-template-rows:auto auto auto minmax(85px,1fr) auto}
 button.scripture-ref.scripture-search-hit{box-shadow:inset 0 -2px #ae752d}
+.scripture-pop{display:flex;flex-direction:column;gap:3px}
+.scripture-pop[hidden],.scripture-pop [hidden]{display:none}
+.scripture-modes{display:flex;flex-wrap:wrap;gap:.35rem;margin:.45rem 0 0}
+.scripture-modes button,.scripture-passage button{padding:.3rem .52rem;background:var(--paper);color:var(--accent);border:1px solid var(--line);border-radius:.55rem;font:inherit;font-size:.77rem;cursor:pointer}
+.scripture-modes button[aria-pressed=true]{border-color:currentColor;background:var(--verse-bg);color:var(--verse-accent);font-weight:730}
+.scripture-pop .scripture-close{background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:.55rem;cursor:pointer}
+.scripture-passage{overflow:auto;overscroll-behavior:contain;min-height:70px;max-height:min(40dvh,420px);flex:0 1 auto;border:1px solid var(--line);border-radius:.75rem;background:var(--paper);padding:.2rem .8rem}
+.scripture-passage p{margin:.45rem 0;line-height:1.75;font-size:clamp(.87rem,2.7vw,1rem)}
+.scripture-passage sup{margin-inline-end:.43rem;color:var(--verse-accent);font-weight:730;font-size:.72em}
+.scripture-pop iframe{flex-shrink:0}

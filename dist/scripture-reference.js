@@ -163,7 +163,7 @@ REV|22|啟|启 啓 啟示錄 啓示錄 启示录 Revelation Rev`;
         const bible = 'https://www.bible.com/zh-TW/bible/139/' + reference.book.code + '.' + anchor + '.RCUV';
         const label = section && (chapter === endChapter || c === endChapter)
           ? reference.book.label + c + ':' + section : chapterStart ? reference.book.label + c + ':' + from + ' 起' : reference.book.label + chapterLabel(c,c);
-        result.push({label,fhl,bible});
+        result.push({label,fhl,bible,code:reference.book.code,chapter:c,from,to});
       }
     }
     return result;

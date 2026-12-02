@@ -10,47 +10,140 @@ const places=[
 {id:'geneva',name:'日内瓦',latin:'Genève / Geneva',icon:'✦',lat:46.2044,lon:6.1432,year:'16世纪网络',kind:'network',region:'日内瓦城邦 → 今瑞士',title:'一座城市，连接训练、出版与跨境教会',context:'日内瓦是改革宗传播的重要节点。其改革遗产不是三份文献都在此写成，而是神学、教会实践与人员交流帮助形成跨地域网络。',culture:'法语环境、城市教会与跨境交流使改革宗信仰具有国际联系。今天的国际宗教改革博物馆也以文献、器物与艺术展示这段历史。',core:'欧陆不是单一民族或一种性格；认信的合一由共同的福音维系，不由地理距离或文化优势保证。',read:'比9、27；海主日21',source:'https://www.geneve.com/de/unternehmen/internationales-museum-der-reformation'}
 ];
 const host=document.querySelector('#atlas');if(!host)return;
-host.innerHTML=`<div class="atlas-top"><div><span class="pill teal">◈ 历史地理实验室</span><h3>把年代放回城市，把教义放回处境</h3></div><label>观察路线 <select id="atlasRoute"><option value="all">全部节点</option><option value="belgic">✒ 逼迫中的告白</option><option value="heidelberg">▤ 教导与传播</option><option value="dort">⚖ 争议与辨明</option><option value="network">✦ 跨境网络</option></select></label></div><div class="atlas-grid"><div class="atlas-visual"><div class="geo-stage"><img src="assets/europe.svg" width="930" height="650" alt="西欧现代地理定位底图：荷兰、比利时、法国、德国、瑞士" loading="lazy" decoding="async"><svg class="route-overlay" viewBox="0 0 930 650" aria-hidden="true"><path class="network-line" d="M567 545Q720 400 724 347Q550 230 490 197Q410 200 396 273"/></svg><div id="geoPins"></div><div class="map-stamp">◉ 地理定位 · 不是历史疆界</div></div><p class="map-caption">底图随本站保存，无须地图服务。连线仅示意思想与教会联系，<strong>不表示实际旅行、边界或道路</strong>。现代坐标为城市中心近似值。</p><div id="atlasDates" class="atlas-dates" aria-label="历史时间轴"></div><div id="cityButtons" class="city-buttons" aria-label="选择历史城市"></div></div><article id="placeStory" class="place-story" aria-live="polite"></article></div><div class="live-map"><div class="live-map-bar"><div><span class="pill gold">◎ 当代在线地图</span><h3 id="mapHeading">定位海德堡</h3></div><label>地图来源 <select id="mapProvider"><option value="osm">OpenStreetMap 街道</option><option value="esri">Esri 卫星与地名</option><option value="bing">Bing 街道</option></select></label><button id="loadMap" class="primary">打开在线地图 ↗</button><button id="nextMap" hidden>换一张地图 →</button><button id="closeMap" hidden>收起地图</button></div><p class="map-caption">在线底图显示<strong>今天的街道与地形</strong>，并非16世纪疆界或实时历史事件。没有单一服务能保证所有地区可达；空白时可切换来源或使用下方独立链接。只在打开后加载。</p><div class="live-placeholder" id="mapPlaceholder"><span>⌖</span><b>先认识历史，再观察今天的街区</b><p>点击城市即可联动坐标；有三个站内图层和五个独立入口。街图与影像的更新时间由各提供方决定。</p></div><iframe id="liveMap" title="当代在线街道地图" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" hidden></iframe><p id="mapStatus" class="map-status" role="status">尚未请求外部地图。</p><div id="mapLinks" class="map-links"></div></div>`;
-const qs=s=>host.querySelector(s);let selected=places[1],active=false;
+host.innerHTML=`<div class="atlas-top"><div><span class="pill teal">◈ 历史地理实验室</span><h3>把年代放回城市，把教义放回处境</h3></div><label>观察路线 <select id="atlasRoute"><option value="all">全部节点</option><option value="belgic">✒ 逼迫中的告白</option><option value="heidelberg">▤ 教导与传播</option><option value="dort">⚖ 争议与辨明</option><option value="network">✦ 跨境网络</option></select></label></div><div class="atlas-grid"><div class="atlas-visual"><div class="geo-stage"><img src="assets/europe.svg" width="930" height="650" alt="西欧现代地理定位底图：荷兰、比利时、法国、德国、瑞士" loading="lazy" decoding="async"><svg class="route-overlay" viewBox="0 0 930 650" aria-hidden="true"><path class="network-line" d="M567 545Q720 400 724 347Q550 230 490 197Q410 200 396 273"/></svg><div id="geoPins"></div><div class="map-stamp">◉ 地理定位 · 不是历史疆界</div></div><p class="map-caption">底图随本站保存，无须地图服务。连线仅示意思想与教会联系，<strong>不表示实际旅行、边界或道路</strong>。现代坐标为城市中心近似值。</p><div id="atlasDates" class="atlas-dates" aria-label="历史时间轴"></div><div id="cityButtons" class="city-buttons" aria-label="选择历史城市"></div></div><article id="placeStory" class="place-story" aria-live="polite"></article></div><div class="live-map"><div class="live-map-bar"><div><span class="pill gold">当代地图</span><h3 id="mapHeading">定位海德堡</h3></div><label>在线图层 <select id="mapProvider"><option value="esri">Esri 街道</option><option value="osm">OpenStreetMap 街道</option><option value="satellite">Esri 卫星</option></select></label><button id="loadMap" class="primary">加载在线图</button><button id="closeMap" hidden>使用本地图</button></div><div class="city-map-surface"><img id="localMap" width="640" height="400" loading="lazy" decoding="async" alt=""><canvas id="liveMap" width="640" height="400" role="img" hidden></canvas><span class="city-map-pin" aria-hidden="true"></span></div><div class="live-map-controls"><p id="mapStatus" class="map-status" role="status">本地地图可直接阅读。</p><div id="mapZoom" aria-label="在线地图缩放" hidden><button id="zoomMapOut" type="button" aria-label="缩小地图">−</button><button id="zoomMapIn" type="button" aria-label="放大地图">+</button></div></div><p class="map-caption" id="mapCredits"></p><div id="mapLinks" class="map-links"></div></div>`;
+const qs=s=>host.querySelector(s);
+const localMap=qs('#localMap'), surface=qs('#liveMap'), mapStatus=qs('#mapStatus');
+let selected=places[1], active=false, mapGeneration=0, zoom=13;
 const imagery='28e2fdce73a5455c9722b9fb24131ed5';
-const providers={osm:'OpenStreetMap',esri:'Esri',bing:'Bing'};
-let requestTimer, mapKey='';
+const providers={osm:'OpenStreetMap',esri:'Esri 街道',satellite:'Esri 卫星'};
 function urls(p){
  const point=p.lat+','+p.lon;
  return {
   osm:[providers.osm,`https://www.openstreetmap.org/?mlat=${p.lat}&mlon=${p.lon}#map=12/${p.lat}/${p.lon}`],
-  esri:[providers.esri,`https://www.arcgis.com/apps/mapviewer/index.html?webmap=${imagery}&center=${p.lon},${p.lat}&level=12`],
-  bing:[providers.bing,`https://www.bing.com/maps?cp=${p.lat}~${p.lon}&lvl=12`],
+  esri:['Esri 地图',`https://www.arcgis.com/apps/mapviewer/index.html?webmap=${imagery}&center=${p.lon},${p.lat}&level=12`],
+  bing:['Bing 地图',`https://www.bing.com/maps?cp=${p.lat}~${p.lon}&lvl=12`],
   google:['Google',`https://www.google.com/maps/search/?api=1&query=${point}`],
   apple:['Apple',`https://maps.apple.com/?ll=${point}&q=${encodeURIComponent(p.latin)}`]
  };
 }
-function showMap(force=false){
- const p=selected, type=qs('#mapProvider').value, frame=qs('#liveMap'), key=type+':'+p.id;
- if(key===mapKey&&!force)return;
- active=true;mapKey=key;
- frame.hidden=false;qs('#mapPlaceholder').hidden=true;qs('#closeMap').hidden=false;qs('#nextMap').hidden=false;
- qs('#loadMap').textContent='重新加载 ↻';
- const bbox=[p.lon-.16,p.lat-.10,p.lon+.16,p.lat+.10].join(',');
- const embeds={
-  osm:`https://www.openstreetmap.org/export/embed.html?bbox=${encodeURIComponent(bbox)}&layer=mapnik&marker=${p.lat}%2C${p.lon}`,
-  esri:`https://www.arcgis.com/apps/Embed/index.html?webmap=${imagery}&extent=${bbox}&zoom=true&scale=true`,
-  bing:`https://www.bing.com/maps/embed?h=420&w=800&cp=${p.lat}~${p.lon}&lvl=11&typ=d&sty=r&src=SHELL&FORM=MBEDV8`
- };
- const status=qs('#mapStatus');
- clearTimeout(requestTimer);
- status.textContent=`正在请求 ${providers[type]} · ${p.name}…`;
- frame.onload=()=>{
-  if(mapKey!==key)return;
-  clearTimeout(requestTimer);
-  status.textContent=`${providers[type]} · ${p.name}。如地图空白，换一张地图或打开独立入口。`;
- };
- requestTimer=setTimeout(()=>{
-  if(mapKey===key)status.textContent=`${providers[type]} 响应较慢。可以换源、重试，或继续使用上方的本地地图。`;
- },8000);
- frame.src=embeds[type];
+const osmCredit = '<a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>';
+const credits = {
+ osm: osmCredit,
+ esri: '© Esri, HERE, Garmin, USGS, NGA',
+ satellite: '© Esri, Maxar, Earthstar Geographics, and the GIS User Community'
+};
+
+function setCredits(source) {
+ qs('#mapCredits').innerHTML = (source ? credits[source] : osmCredit) + ' · 现代地理定位';
 }
-function pick(id){selected=places.find(p=>p.id===id)||places[1];const p=selected;host.querySelectorAll('[data-date-city]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.dateCity===id)));host.querySelectorAll('[data-city]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.city===id)));qs('#placeStory').innerHTML=`<div class="place-kicker">${p.icon} ${p.year} · ${p.region}</div><h3>${p.name}<small>${p.latin}</small></h3><h4>${p.title}</h4><dl><dt>▤ 真实处境</dt><dd>${p.context}</dd><dt>◈ 文化如何进入文本</dt><dd>${p.culture}</dd><dt>✦ 必须抓住的核心</dt><dd class="core-note">${p.core}</dd></dl><p class="ref">交叉研读：${p.read}</p><a class="source" href="${p.source}" target="_blank" rel="noopener">核查历史来源 ↗</a>`;qs('#mapHeading').textContent='定位'+p.name;const u=urls(p);qs('#mapLinks').innerHTML=`<span class="coordinates">⌖ ${p.lat.toFixed(4)}°N · ${p.lon.toFixed(4)}°E</span>`+Object.values(u).map(([name,url])=>`<a href="${url}" target="_blank" rel="noopener">${name} ↗</a>`).join('');qs('#placeStory').dataset.city=p.id;if(active)showMap();document.dispatchEvent(new Event('gt:atlas'));}
+
+function showLocalMap() {
+ localMap.src='assets/cities/'+selected.id+'.svg';
+ localMap.alt=selected.name+'现代街区图';
+ localMap.hidden=false;
+ surface.hidden=true;
+ surface.removeAttribute('data-source');
+ setCredits();
+}
+
+function image(url) {
+ return new Promise((resolve,reject)=>{
+  const picture=new Image();
+  const timeout=setTimeout(()=>{
+   picture.onload=null;
+   picture.onerror=null;
+   picture.removeAttribute('src');
+   reject(new Error('Map request timed out'));
+  },5200);
+  picture.onload=()=>{
+   clearTimeout(timeout);
+   if(picture.naturalWidth<128||picture.naturalHeight<128)reject(new Error('Invalid map image'));
+   else resolve(picture);
+  };
+  picture.onerror=()=>{
+   clearTimeout(timeout);
+   reject(new Error('Map source unavailable'));
+  };
+  picture.src=url;
+ });
+}
+
+async function renderMap(source, city, level) {
+ const width=surface.width, height=surface.height;
+ if(source!=='osm'){
+  const halfX=.09 * 2**(13-level);
+  const halfY=halfX * (height/width) * Math.cos(city.lat*Math.PI/180);
+  const bbox=[city.lon-halfX,city.lat-halfY,city.lon+halfX,city.lat+halfY].join(',');
+  const query=new URLSearchParams({bbox,bboxSR:'4326',imageSR:'3857',size:width+','+height,format:'jpg',f:'image'});
+  const layer=source==='satellite'?'World_Imagery':'World_Street_Map';
+  const bitmap=await image('https://server.arcgisonline.com/ArcGIS/rest/services/'+layer+'/MapServer/export?'+query);
+  return ctx=>ctx.drawImage(bitmap,0,0,width,height);
+ }
+ const circumference=256*2**level;
+ const latitude=city.lat*Math.PI/180;
+ const centerX=(city.lon+180)/360*circumference;
+ const centerY=(1-Math.asinh(Math.tan(latitude))/Math.PI)/2*circumference;
+ const left=Math.round(centerX-width/2), top=Math.round(centerY-height/2);
+ const tiles=[];
+ for(let x=Math.floor(left/256);x<=Math.floor((left+width-1)/256);x++){
+  for(let y=Math.floor(top/256);y<=Math.floor((top+height-1)/256);y++){
+   tiles.push(image(`https://tile.openstreetmap.org/${level}/${x}/${y}.png`)
+    .then(bitmap=>({bitmap,x:x*256-left,y:y*256-top})));
+  }
+ }
+ const results=await Promise.all(tiles);
+ return ctx=>{for(const tile of results)ctx.drawImage(tile.bitmap,tile.x,tile.y,256,256)};
+}
+
+async function showMap(){
+ const request=++mapGeneration;
+ const initial=qs('#mapProvider').value;
+ const backup=initial==='osm'?'esri':'osm';
+ active=true;
+ showLocalMap();
+ qs('#closeMap').hidden=false;
+ qs('#mapZoom').hidden=false;
+ qs('#loadMap').textContent='刷新在线图';
+ for(const source of [initial,backup]){
+  if(request!==mapGeneration)return;
+  mapStatus.textContent=(source===backup?'正在换源：':'正在更新：')+providers[source]+' · 本地图仍可阅读。';
+  try{
+   const render=await renderMap(source,selected,zoom);
+   if(request!==mapGeneration)return;
+   render(surface.getContext('2d'));
+   surface.setAttribute('aria-label',selected.name+' · '+providers[source]);
+   surface.dataset.source=source;
+   surface.hidden=false;
+   localMap.hidden=true;
+   qs('#mapProvider').value=source;
+   setCredits(source);
+   mapStatus.textContent='已显示 '+providers[source]+' · '+selected.name+' · '+zoom+' 级';
+   return;
+  }catch{/* The next provider is tried only after an explicit online action. */}
+ }
+ if(request===mapGeneration)mapStatus.textContent='在线来源暂未响应，已保留本站街图。';
+}
+
+function closeMap(){
+ ++mapGeneration;
+ active=false;
+ showLocalMap();
+ qs('#mapZoom').hidden=true;
+ qs('#closeMap').hidden=true;
+ qs('#loadMap').textContent='加载在线图';
+ mapStatus.textContent='本地街图 · 无需外部地图服务。';
+}
+
+function changeZoom(delta){
+ const next=Math.max(11,Math.min(16,zoom+delta));
+ if(next===zoom)return;
+ zoom=next;
+ qs('#zoomMapOut').disabled=zoom===11;
+ qs('#zoomMapIn').disabled=zoom===16;
+ void showMap();
+}
+
+function pick(id){selected=places.find(p=>p.id===id)||places[1];const p=selected;host.querySelectorAll('[data-date-city]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.dateCity===id)));host.querySelectorAll('[data-city]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.city===id)));qs('#placeStory').innerHTML=`<div class="place-kicker">${p.icon} ${p.year} · ${p.region}</div><h3>${p.name}<small>${p.latin}</small></h3><h4>${p.title}</h4><dl><dt>▤ 真实处境</dt><dd>${p.context}</dd><dt>◈ 文化如何进入文本</dt><dd>${p.culture}</dd><dt>✦ 必须抓住的核心</dt><dd class="core-note">${p.core}</dd></dl><p class="ref">交叉研读：${p.read}</p><a class="source" href="${p.source}" target="_blank" rel="noopener">核查历史来源 ↗</a>`;qs('#mapHeading').textContent='定位'+p.name;const u=urls(p);qs('#mapLinks').innerHTML=`<span class="coordinates">⌖ ${p.lat.toFixed(4)}°N · ${p.lon.toFixed(4)}°E</span>`+Object.values(u).map(([name,url])=>`<a href="${url}" target="_blank" rel="noopener">${name} ↗</a>`).join('');qs('#placeStory').dataset.city=p.id;if(active)void showMap();else closeMap();document.dispatchEvent(new Event('gt:atlas'));}
 function route(kind,preferred=selected.id){const visible=kind==='all'?places:places.filter(p=>p.kind===kind);qs('#cityButtons').innerHTML=visible.map(p=>`<button data-city="${p.id}" aria-pressed="false">${p.icon} ${p.name}<small>${p.year}</small></button>`).join('');qs('#geoPins').innerHTML=visible.map(p=>`<button class="geo-pin" data-kind="${p.kind}" data-city="${p.id}" style="left:${((p.lon+3)*62/930*100).toFixed(2)}%;top:${((55-p.lat)*62/650*100).toFixed(2)}%" title="${p.name}" aria-label="地图节点：${p.name}" aria-pressed="false"><span></span></button>`).join('');pick(visible.some(p=>p.id===preferred)?preferred:visible[0].id);}
 document.addEventListener('gt:city',e=>{qs('#atlasRoute').value='all';route('all',e.detail)});host.addEventListener('click',e=>{const b=e.target.closest('[data-city]');if(b)pick(b.dataset.city)});const dates=[
  ['tournai','1561','图尔奈写作'],['heidelberg','1563','海德堡出版'],
@@ -64,6 +157,11 @@ qs('#atlasDates').addEventListener('click',event=>{
  qs('#atlasRoute').value='all';
  route('all',item.dataset.dateCity);
 });
-qs('#atlasRoute').onchange=e=>route(e.target.value);qs('#loadMap').onclick=()=>showMap(true);
-qs('#nextMap').onclick=()=>{const menu=qs('#mapProvider');menu.selectedIndex=(menu.selectedIndex+1)%menu.options.length;showMap()};qs('#mapProvider').onchange=()=>{if(active)showMap()};qs('#closeMap').onclick=()=>{active=false;mapKey='';clearTimeout(requestTimer);qs('#liveMap').onload=null;qs('#liveMap').removeAttribute('src');qs('#nextMap').hidden=true;qs('#liveMap').hidden=true;qs('#mapPlaceholder').hidden=false;qs('#closeMap').hidden=true;qs('#loadMap').textContent='打开在线地图 ↗';qs('#mapStatus').textContent='地图已收起，已卸载外部页面。'};route('all');
+qs('#atlasRoute').onchange=event=>route(event.target.value);
+qs('#loadMap').onclick=()=>void showMap();
+qs('#mapProvider').onchange=()=>{if(active)void showMap()};
+qs('#closeMap').onclick=closeMap;
+qs('#zoomMapOut').onclick=()=>changeZoom(-1);
+qs('#zoomMapIn').onclick=()=>changeZoom(1);
+route('all');
 })();

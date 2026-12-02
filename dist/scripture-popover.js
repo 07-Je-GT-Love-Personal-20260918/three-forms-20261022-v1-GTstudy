@@ -1,10 +1,11 @@
 (() => {
   const {parse,views} = globalThis.GTScriptureReferences;
   const references = new WeakMap();
+  const localBooks = new Map();
   const pending = new Set();
   const ignore = 'a,button,input,textarea,select,iframe,script,style,code,[data-no-scripture],.scripture-pop';
-  let scheduled = false, active = null, list = [], generation = 0, timer = 0;
-  let panel, title, versions, status, frame, external, alternate;
+  let scheduled = false, active = null, list = [], generation = 0, timer = 0, mode = 'local';
+  let panel, title, versions, status, passage, frame, external, alternate;
 
   function createPanel() {
     panel = document.createElement('aside');
@@ -14,25 +15,41 @@
     panel.setAttribute('aria-labelledby','scriptureTitle');
     panel.innerHTML = `
       <header class="scripture-top">
-        <div><small>和合本修订版 · 2010</small><h2 id="scriptureTitle"></h2></div>
+        <div><small>经文对读</small><h2 id="scriptureTitle"></h2></div>
         <button class="scripture-close" type="button" aria-label="关闭经文">×</button>
       </header>
+      <div class="scripture-modes" role="group" aria-label="选择经文译本">
+        <button type="button" data-verse-mode="local" aria-pressed="true">新标点和合本</button>
+        <button type="button" data-verse-mode="online" aria-pressed="false">和合本修订版 2010</button>
+      </div>
       <label class="scripture-versions">段落 <select aria-label="选择经文章节"></select></label>
       <p class="scripture-status" role="status"></p>
-      <iframe title="和合本修订版 2010 经文" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin allow-forms"></iframe>
-      <footer class="scripture-links"><small>译文 © 2006、2010 香港圣经公会</small>
-        <div><a class="scripture-external" target="_blank" rel="noopener">在信望爱阅读 ↗</a>
-        <a class="scripture-alternate" target="_blank" rel="noopener">在 YouVersion 阅读 ↗</a></div>
+      <div class="scripture-passage" aria-label="新标点和合本经文" tabindex="0"></div>
+      <iframe title="和合本修订版 2010 经文" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin allow-forms" hidden></iframe>
+      <footer class="scripture-links"><small class="scripture-license"></small>
+        <div><a class="scripture-external" target="_blank" rel="noopener">2010 · 信望爱 ↗</a>
+        <a class="scripture-alternate" target="_blank" rel="noopener">2010 · YouVersion ↗</a></div>
       </footer>`;
     document.body.append(panel);
     title = panel.querySelector('h2');
     versions = panel.querySelector('select');
     status = panel.querySelector('[role=status]');
+    passage = panel.querySelector('.scripture-passage');
     frame = panel.querySelector('iframe');
     external = panel.querySelector('.scripture-external');
     alternate = panel.querySelector('.scripture-alternate');
     panel.querySelector('.scripture-close').onclick = () => close(true);
     versions.onchange = () => show(Number(versions.value));
+    for (const button of panel.querySelectorAll('[data-verse-mode]')) {
+      button.onclick = () => {
+        if (mode === button.dataset.verseMode) return;
+        mode = button.dataset.verseMode;
+        for (const item of panel.querySelectorAll('[data-verse-mode]')) {
+          item.setAttribute('aria-pressed', String(item === button));
+        }
+        show(Number(versions.value));
+      };
+    }
   }
 
   function close(returnFocus = false) {
@@ -47,24 +64,87 @@
     active = null;
   }
 
+  function localBook(code) {
+    if (!localBooks.has(code)) {
+      const asset = new URL('assets/bible/' + code + '.json', document.baseURI);
+      const request = fetch(asset).then(response => {
+        if (!response.ok) throw new Error('Book unavailable');
+        return response.json();
+      }).catch(error => {
+        localBooks.delete(code);
+        throw error;
+      });
+      localBooks.set(code, request);
+    }
+    return localBooks.get(code);
+  }
+
+  async function showLocal(selected, request) {
+    status.textContent = '正在读取本站经文…';
+    try {
+      const book = await localBook(selected.code);
+      if (request !== generation) return;
+      const entries = Object.entries(book[selected.chapter] ?? {}).filter(([key]) => {
+        const number = Number(key);
+        return number >= selected.from && (!selected.to || number <= selected.to);
+      });
+      const rows = entries.map(([number, text]) => {
+        const row = document.createElement('p');
+        const verse = document.createElement('sup');
+        verse.textContent = number;
+        row.append(verse, document.createTextNode(text));
+        return row;
+      });
+      passage.replaceChildren(...rows);
+      passage.scrollTop = 0;
+      status.textContent = rows.length
+        ? rows.length + (rows.length > 2 ? ' 节 · 可滚动阅读全段' : ' 节 · 本站经文')
+        : '此节号在本站译本中没有独立条目，可查看 2010 版。';
+    } catch {
+      if (request !== generation) return;
+      status.textContent = '本站经文暂未加载。请重试，或打开下方的 2010 版入口。';
+      const retry = document.createElement('button');
+      retry.type = 'button';
+      retry.textContent = '重试';
+      retry.onclick = () => show(Number(versions.value));
+      passage.replaceChildren(retry);
+    }
+  }
+
   function show(index) {
     const selected = list[index];
     if (!selected) return;
     const request = ++generation;
     clearTimeout(timer);
+    frame.onload = null;
+    frame.removeAttribute('src');
     external.href = selected.fhl;
     alternate.href = selected.bible;
+    const useLocal = mode === 'local';
+    panel.querySelector('.scripture-license').textContent = useLocal
+      ? '新标点和合本 · eBible.org 公版' : '2010 译文 © 香港圣经公会';
+    frame.hidden = useLocal;
+    passage.hidden = !useLocal;
+    if (useLocal) {
+      passage.replaceChildren();
+      void showLocal(selected, request);
+      return;
+    }
     frame.title = '和合本修订版 2010 · ' + selected.label;
-    status.textContent = '正在加载 ' + selected.label + '…';
+    status.textContent = '正在打开信望爱授权的 2010 版…';
     frame.onload = () => {
       if (request !== generation) return;
       clearTimeout(timer);
-      status.textContent = '如经文区未显示，可使用下方独立入口。';
+      status.textContent = '若此处空白，可切回本站经文，或另开下方的 2010 版入口。';
     };
     timer = setTimeout(() => {
-      if (request === generation) status.textContent = '经文来源响应较慢，可使用下方独立入口。';
-    },5500);
-    frame.src = selected.fhl;
+      if (request !== generation) return;
+      frame.onload = null;
+      frame.removeAttribute('src');
+      frame.hidden = true;
+      status.textContent = '2010 版暂未响应。可切回本站经文，或另开下方入口。';
+    },4200);
+    frame.src = selected.fhl.replace('/new/read.php', '/gbdoc/new/read.php');
   }
 
   function position(button) {
@@ -73,7 +153,7 @@
     const roomBelow = innerHeight - rect.bottom - 24;
     const aboveTrigger = roomAbove > roomBelow;
     panel.classList.toggle('top-edge', aboveTrigger);
-    panel.style.setProperty('--verse-room', Math.max(190, aboveTrigger ? roomAbove : roomBelow) + 'px');
+    panel.style.setProperty('--verse-room', Math.max(270, aboveTrigger ? roomAbove : roomBelow) + 'px');
     if (innerWidth > 1050) panel.classList.toggle('opposite-side', rect.left > innerWidth / 2);
     else panel.classList.remove('opposite-side');
   }

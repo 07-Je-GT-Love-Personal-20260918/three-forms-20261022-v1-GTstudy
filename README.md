@@ -1,12 +1,12 @@
 # 归属于基督 · 三项联合信条研读
 
-**主题：三项联合信条｜时间：2026-12-02（Asia/Taipei）｜版本：v1.8.0｜标识：三项联合信条-20261202-v1.8.0-GTstudy**
+**主题：三项联合信条｜时间：2026-12-03（Asia/Taipei）｜版本：v1.9.0｜标识：三项联合信条-20261203-v1.9.0-GTstudy**
 
 ## 公开访问
 
 - GitHub Pages：https://07-je-gt-love-personal-20260918.github.io/three-forms-20261022-v1-GTstudy/
-- Surge：https://three-forms-20261202-v180-gtstudy.surge.sh
-- Vercel：https://three-forms-20261202-v180-gtstudy.vercel.app
+- Surge：https://three-forms-20261203-v190-gtstudy.surge.sh
+- Vercel：https://three-forms-20261203-v190-gtstudy.vercel.app
 - 源码：https://github.com/07-Je-GT-Love-Personal-20260918/three-forms-20261022-v1-GTstudy
 
 ## 内容与范围
@@ -19,7 +19,7 @@
 
 指定网站正文从 [六份文献入口](https://07-je-gt-love-personal-20260918.github.io/three-forms-20261022-v1-GTstudy/cci.html#official) 进入。导读各主日及各条文可直接跳转到对应原页。线上与 2015 版 PDF 有用字和标点差异，请按所需版本核查。用户确认授权发布三份原版讲义和 2015 版洁净阅读摘页。各讲义保留原有署名、版权声明及版式。
 
-其他来源和版本注意事项见网页末尾。页面使用本机字体，不请求外部字体服务。核心页面、示意图、地理底图和脚本无第三方运行库依赖；真实在线地图仅在点击打开后请求OpenStreetMap、Esri 或 Bing。
+其他来源和版本注意事项见网页末尾。页面使用本机字体，不请求外部字体服务。核心页面、示意图、地理底图和脚本无第三方运行库依赖；七城的本地街图与公版经文由站点提供。在线地图在点击后请求 Esri 或 OpenStreetMap，独立入口另含 Bing、Google 和 Apple。
 
 ## 开发
 
@@ -38,7 +38,7 @@ python -m http.server 8765 --directory dist
 - Vercel：本版通过已登录的CLI将dist发布至生产环境。旧域名可在本目录运行 `vercel deploy dist --prod --yes --scope abners-projects-6f97a189` 更新；本版公开域名的发布流程见下方 v1.2.0 更新记录。本版没有承诺或配置Vercel Git自动部署。
 - Surge：使用已有登录会话运行 `surge ./dist three-forms-20261201-v160-gtstudy.surge.sh`。后续版本可更换域名版本号。
 - 密钥、密码及登录状态由各平台的登录机制管理。
-- 恢复：切换到版本标签 `v1.0.0-20261022`，检查后重新部署dist。本版恢复标签为 `v1.8.0-20261202`。更新前快照保留在 `v1.7.0-20261201`，旧版 Surge 与 Vercel 域名的版本号为 `v170`。版本更新时修改README、网页版本标记并新增标签。
+- 恢复：切换到版本标签 `v1.0.0-20261022`，检查后重新部署dist。本版恢复标签为 `v1.9.0-20261203`。更新前快照保留在 `v1.8.0-20261202`，旧版 Surge 与 Vercel 域名的版本号为 `v180`。版本更新时修改README、网页版本标记并新增标签。
 
 ## v1.1 使用方法与维护
 
@@ -52,6 +52,13 @@ python -m http.server 8765 --directory dist
 - 保留原有三个访问地址，避免书签失效；URL里的20261022/v1为项目创建标识，页面内标识和Git标签表达当前发布版本。
 
 ## 更新记录
+
+### v1.9.0 · 2026-12-03
+
+- 经文弹窗默认显示随站发布的新标点和合本。66 卷按需读取，有独立的 2010 线上选项、信望爱及 YouVersion 直达入口。两个译本各自标注，本站无须加载第三方脚本才能读公版经文。
+- 七城各有一幅随站发布的现代街图。按需加载 Esri 街道、卫星或 OpenStreetMap，提供缩放。检测图像实际加载结果，失败自动换另一服务。服务均不可用时保留本站街图。
+- 再对照 CCstudy 的跨卷导航、重点样式及 GROKstudy 的章节层级与地理模块。在「救赎主线对读」加入六主题、三信条横纵对照表，点击主题定位原有释义、地图与复述。参考站及逐页结构检查范围见 v1.8.0。
+- 公版文本以 eBible.org 的 [cmn-cu89s](https://ebible.org/details.php?id=cmn-cu89s) 数据为准。可将其 VPL ZIP 作为参数运行 `python make_scripture.py <zip>` 重建。本地城市地图由 `make_city_maps.py` 生成，数据来源与获取方式见 MAP-SOURCES.md。
 
 ### v1.8.0 · 2026-12-02
 

@@ -80,6 +80,17 @@
   gap: .42rem;
 }
 .journey-track li { min-width: 0; }
+.journey-matrix { margin: 0 0 1rem; padding: .6rem .8rem; border: 1px solid var(--line); border-radius: .75rem; background: var(--paper); }
+.journey-matrix summary { cursor: pointer; color: var(--accent); font-weight: 730; }
+.journey-matrix summary .gt-icon { vertical-align: -.23em; margin-inline-end: .35rem; }
+.journey-matrix p { margin: .4rem 0; color: var(--muted); font-size: .86rem; }
+.journey-matrix .matrix-scroll { overflow-x: auto; overscroll-behavior-inline: contain; border: 1px solid var(--line); border-radius: .55rem; }
+.journey-matrix table { width: 100%; min-width: 620px; border-collapse: collapse; font-size: .87rem; }
+.journey-matrix :is(th,td) { padding: .42rem .6rem; border-bottom: 1px solid var(--line); text-align: start; }
+.journey-matrix :is(thead th,tbody th) { background: var(--soft); }
+.journey-matrix tbody th { position: sticky; inset-inline-start: 0; min-width: 7rem; z-index: 1; }
+.journey-matrix tr:last-child > * { border-bottom: 0; }
+.journey-matrix a[aria-current] { font-weight: 800; text-decoration-style: double; }
 .journey-node {
   --node-color: #22568c;
   --node-bg: #e4effe;
@@ -133,6 +144,8 @@
 .journey-columns h3 { margin: 0 0 .24rem; font-size: 1.05rem; }
 .journey-columns p { text-wrap: pretty; margin: 0; }
 .journey-text > section { margin: 0 0 1.1rem; }
+.journey-distinction { margin: 0; padding: .68rem .85rem; border-radius: .55rem; border: 1px solid var(--line); font-size: .92rem; }
+.journey-distinction strong { display: block; color: var(--gold); margin-bottom: .2rem; }
 .journey-covenant {
   padding: .8rem .9rem;
   background: var(--soft);

@@ -1,5 +1,6 @@
 (() => {
   const links = [...document.querySelectorAll('.journey-node')];
+  const relatedLinks = [...document.querySelectorAll('.journey-matrix [data-topic]')];
   const panels = new Map(links.map(link => [link.dataset.topic, document.querySelector(link.hash)]));
   const places = [...document.querySelectorAll('.journey-place[data-related-topic]')];
   const first = links[0].dataset.topic;
@@ -7,7 +8,7 @@
 
   function select(id) {
     for (const [topic, panel] of panels) panel.hidden = topic !== id;
-    for (const link of links) {
+    for (const link of [...links, ...relatedLinks]) {
       if (link.dataset.topic === id) link.setAttribute('aria-current', 'step');
       else link.removeAttribute('aria-current');
     }
@@ -41,7 +42,7 @@
     if (!reduceMotion.matches && panel.animate) {
       panel.animate([{opacity: .72}, {opacity: 1}], {duration: 180, easing: 'ease-out'});
     }
-    if (link.classList.contains('journey-next')) panel.scrollIntoView({block: 'start'});
+    if (!link.classList.contains('journey-node')) panel.scrollIntoView({block: 'start'});
   });
 
   addEventListener('hashchange', fromHash);

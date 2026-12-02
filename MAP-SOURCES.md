@@ -27,3 +27,10 @@
 - 用户提供的2015版中文手册继续作为三份文献定位与背景核对材料，未公开上传。
 
 城市卡和文化机制比较属于原创综合解读；文化说明不能反过来充当教义真实性的证据。历史、教义与现代地图信息分别标注。
+
+
+## v1.9.0 本地街图与在线图层
+
+- 七幅街区图依据 2026-12-03 获取的 OpenStreetMap 小范围城市中心 XML 数据绘制。出处及许可见 [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright)。道路、河道和绿地为简化显示，蓝点标出城市定位。本地街图和历史底图表达不同尺度，均使用现代地理。
+- 如需更新，从 `https://api.openstreetmap.org/api/0.6/map?bbox=西,南,东,北` 下载每城中心小范围 XML。以 `dist/atlas.js` 的经纬度作中心，本版下载范围约为东西各 ±0.004 至 ±0.015 度、南北各 ±0.003 至 ±0.010 度。按城市 ID 命名各 `.osm` 文件后运行 `python make_city_maps.py <数据目录>`。
+- 在线地图一次只加载读者选择的视图。Esri 使用官方 [Export Map](https://developers.arcgis.com/rest/services-reference/enterprise/export-map/) 图层图像。OpenStreetMap 只请求当前窗口所需瓦片，遵循 [瓦片政策](https://operations.osmfoundation.org/policies/tiles/)。站点无预取或镜像在线瓦片，保留对应署名。
