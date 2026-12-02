@@ -1,12 +1,12 @@
 # 归属于基督 · 三项联合信条研读
 
-**主题：三项联合信条｜时间：2026-12-01（Asia/Taipei）｜版本：v1.7.0｜标识：三项联合信条-20261201-v1.7.0-GTstudy**
+**主题：三项联合信条｜时间：2026-12-02（Asia/Taipei）｜版本：v1.8.0｜标识：三项联合信条-20261202-v1.8.0-GTstudy**
 
 ## 公开访问
 
 - GitHub Pages：https://07-je-gt-love-personal-20260918.github.io/three-forms-20261022-v1-GTstudy/
-- Surge：https://three-forms-20261201-v170-gtstudy.surge.sh
-- Vercel：https://three-forms-20261201-v170-gtstudy.vercel.app
+- Surge：https://three-forms-20261202-v180-gtstudy.surge.sh
+- Vercel：https://three-forms-20261202-v180-gtstudy.vercel.app
 - 源码：https://github.com/07-Je-GT-Love-Personal-20260918/three-forms-20261022-v1-GTstudy
 
 ## 内容与范围
@@ -38,7 +38,7 @@ python -m http.server 8765 --directory dist
 - Vercel：本版通过已登录的CLI将dist发布至生产环境。旧域名可在本目录运行 `vercel deploy dist --prod --yes --scope abners-projects-6f97a189` 更新；本版公开域名的发布流程见下方 v1.2.0 更新记录。本版没有承诺或配置Vercel Git自动部署。
 - Surge：使用已有登录会话运行 `surge ./dist three-forms-20261201-v160-gtstudy.surge.sh`。后续版本可更换域名版本号。
 - 密钥、密码及登录状态由各平台的登录机制管理。
-- 恢复：切换到版本标签 `v1.0.0-20261022`，检查后重新部署dist。本版恢复标签为 `v1.7.0-20261201`。更新前快照保留在 `v1.6.0-20261201`，旧版 Surge 与 Vercel 域名的版本号为 `v160`。版本更新时修改README、网页版本标记并新增标签。
+- 恢复：切换到版本标签 `v1.0.0-20261022`，检查后重新部署dist。本版恢复标签为 `v1.8.0-20261202`。更新前快照保留在 `v1.7.0-20261201`，旧版 Surge 与 Vercel 域名的版本号为 `v170`。版本更新时修改README、网页版本标记并新增标签。
 
 ## v1.1 使用方法与维护
 
@@ -52,6 +52,14 @@ python -m http.server 8765 --directory dist
 - 保留原有三个访问地址，避免书签失效；URL里的20261022/v1为项目创建标识，页面内标识和Git标签表达当前发布版本。
 
 ## 更新记录
+
+### v1.8.0 · 2026-12-02
+
+- 首页可直接进入「救赎主线对读」。六个主题各有经文、地点与处境、圣约脉络、三份信条对照和复述练习。18 个信条位置分别连到本站导读及指定网站原页。主题切换会高亮本地地中海地图中相关地点，可复制主题链接，也可用浏览器前进和后退。
+- 完整的四条研读路线、三级目录、七城地图、视频、五种模式的记忆地图、三份讲义与洁净版从原有入口进入。新页重用系统字体、SVG 图标、经文弹窗和深浅主题，六个主题的 HTML 在无脚本时仍可读。
+- 检查了 CCstudy 的首页、目录与样式、66 卷正文数据、66 组扩展材料及跨卷关联。GTstudy 借鉴固定的阅读提问与关联导航，集中解决六个信条问题。[CCstudy《66 卷圣经》](https://07-je-cc-love-personal-20260918.github.io/bible-reformed-overview-CCstudy/index.html)
+- 核对 GROKstudy 公开首页与同版源仓库，清点 103 个页面的标题及内容结构，包括全文章节和跳转页，并重点对读救赎史、圣约、地理、信条及复习模块。GTstudy 借鉴分层与主动回忆，用原创对读和本站条文定位来呈现。[GROKstudy《整本圣经》](https://07-je-grok-love-personal-20260928.github.io/whole-bible-study-continental-GROKstudy/index.html)
+- 原典链接采用 CCI 指定版本。公开索引和主题导读已整理，未完成 CCI 全站逐文释义。
 
 ### v1.7.0 · 2026-12-01
 
