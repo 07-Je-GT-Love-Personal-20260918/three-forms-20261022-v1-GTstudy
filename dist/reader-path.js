@@ -25,7 +25,7 @@
   function sync() {
     const path = new URLSearchParams(location.search).get('path');
     const target = sectionPath(location.hash.slice(1));
-    show(path === 'all' ? path : target || (supported.has(path) ? path : 'bible'));
+    show(path === 'all' ? path : target || (supported.has(path) ? path : 'forms'));
   }
 
   function follow(path, hash) {

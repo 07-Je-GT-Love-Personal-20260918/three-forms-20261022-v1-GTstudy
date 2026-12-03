@@ -89,6 +89,18 @@
       const response = await fetch('assets/courses/references.json');
       if (!response.ok) return;
       for (const [anchor, links] of Object.entries(await response.json())) {
+        const day = /^hc-(\d+)$/.exec(anchor);
+        const article = /^bc-(\d+)$/.exec(anchor);
+        const canon = /^dort-(\d+)-(\d+|errors)$/.exec(anchor);
+        let textId;
+        if (day) textId = 'text-hc-day-' + day[1];
+        if (article) textId = 'text-bc-' + article[1];
+        if (canon) {
+          const group = Number(canon[1]);
+          const number = canon[2] === 'errors' ? [19, 10, 18, 16][group] : canon[2];
+          textId = 'text-dort-' + (group + 1) + '-' + number;
+        }
+        if (textId) linkInGuide(anchor, './#' + textId, '站内正文');
         for (const [path, label] of links) linkInGuide(anchor, 'https://ccifellowship.org' + path, label + ' ↗');
       }
     } catch { /* The CCI document index remains available in the main directory. */ }

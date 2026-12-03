@@ -1,12 +1,12 @@
 # 归属于基督 · 三项联合信条研读
 
-**主题：三项联合信条｜时间：2026-12-03（Asia/Taipei）｜版本：v2.0.0｜标识：三项联合信条-20261203-v2.0.0-GTstudy**
+**主题：三项联合信条｜时间：2026-12-03（Asia/Taipei）｜版本：v2.1.0｜标识：三项联合信条-20261203-v2.1.0-GTstudy**
 
 ## 公开访问
 
 - GitHub Pages：https://07-je-gt-love-personal-20260918.github.io/three-forms-20261022-v1-GTstudy/
-- Surge：https://three-forms-20261203-v200-gtstudy.surge.sh
-- Vercel：https://three-forms-20261203-v200-gtstudy.vercel.app
+- Surge：https://three-forms-20261203-v210-gtstudy.surge.sh
+- Vercel：https://three-forms-20261203-v210-gtstudy.vercel.app
 - 源码：https://github.com/07-Je-GT-Love-Personal-20260918/three-forms-20261022-v1-GTstudy
 
 ## 内容与范围
@@ -17,7 +17,7 @@
 
 ## 原文与版权
 
-指定网站正文从 [六份文献入口](https://07-je-gt-love-personal-20260918.github.io/three-forms-20261022-v1-GTstudy/cci.html#official) 进入。导读各主日及各条文可直接跳转到对应原页。线上与 2015 版 PDF 有用字和标点差异，请按所需版本核查。用户确认授权发布三份原版讲义和 2015 版洁净阅读摘页。各讲义保留原有署名、版权声明及版式。
+三项联合信条的 CCI 中文译文在主页逐项阅读，三份普世信经在 `creeds.html` 净读与背诵。站内正文由项目已有的 CCI 归档渲染，保留问答、条文、错谬反驳及原注。各项附 CCI 对应原页，2015 年授权手册 PDF 保留为独立版本。用户确认授权发布三份原版讲义和 2015 版洁净阅读摘页。各讲义保留原有署名、版权声明及版式。
 
 其他来源和版本注意事项见网页末尾。页面使用本机字体，不请求外部字体服务。核心页面、示意图、地理底图和脚本无第三方运行库依赖；七城的本地街图与公版经文由站点提供。在线地图在点击后请求 Esri 或 OpenStreetMap，独立入口另含 Bing、Google 和 Apple。
 
@@ -26,19 +26,20 @@
 无构建依赖的静态HTML/CSS/JavaScript；Python只用于重新生成数据。
 
 ```text
+python make_confessions.py
 python build.py
 python -m http.server 8765 --directory dist
 ```
 
-修改 `build.py` 后重新生成 `dist/study.json`；研读首页为 `dist/index.html`，正文为 `dist/study.html`。新版共用样式为 `dist/design-v170.css`，路线切换为 `dist/reader-path.js`，逐条导读仍由 `dist/app.js` 加载。旧首页的章节锚点自动跳转到正文。
+`make_confessions.py` 从 `data/cci` 的现有译文档案生成主页和净读页正文。原文可在关闭脚本时阅读。研究导读仍为 `dist/study.html`，由 `build.py` 更新数据，旧导读锚点继续转发。
 
 ## 发布与恢复
 
 - GitHub Pages：推送main后由GitHub Actions发布dist。仓库Pages的构建来源设置为GitHub Actions。
 - Vercel：本版通过已登录的CLI将dist发布至生产环境。旧域名可在本目录运行 `vercel deploy dist --prod --yes --scope abners-projects-6f97a189` 更新；本版公开域名的发布流程见下方 v1.2.0 更新记录。本版没有承诺或配置Vercel Git自动部署。
-- Surge：使用已有登录会话运行 `surge ./dist three-forms-20261203-v200-gtstudy.surge.sh`。后续版本可更换域名版本号。
+- Surge：使用已有登录会话运行 `surge ./dist three-forms-20261203-v210-gtstudy.surge.sh`。后续版本可更换域名版本号。
 - 密钥、密码及登录状态由各平台的登录机制管理。
-- 恢复：切换到版本标签 `v1.0.0-20261022`，检查后重新部署dist。本版恢复标签为 `v2.0.0-20261203`。更新前快照保留在 `v1.9.0-20261203`，旧版 Surge 与 Vercel 的版本域名含 `v190`。版本更新时修改README、网页版本标记并新增标签。
+- 恢复：切换到版本标签 `v1.0.0-20261022`，检查后重新部署dist。本版恢复标签为 `v2.1.0-20261203`。更新前快照保留在 `v2.0.0-20261203`，旧版 Surge 与 Vercel 的版本域名含 `v200`。版本更新时修改README、网页版本标记并新增标签。
 
 ## v1.1 使用方法与维护
 
@@ -52,6 +53,13 @@ python -m http.server 8765 --directory dist
 - 保留原有三个访问地址，避免书签失效；URL里的20261022/v1为项目创建标识，页面内标识和Git标签表达当前发布版本。
 
 ## 更新记录
+
+### v2.1.0 · 2026-12-03
+
+- 首页直接读三项联合信条。删除 66 卷书架、逐卷导读数据、书架样式和脚本。经文弹窗保留公版经文数据。
+- 站内静态正文覆盖海德堡 52 主日与 129 问、比利时 37 条、多特 59 条正论与四组错谬反驳。正文、脚注与导读分开，每项保留对应 CCI 原页。多特的 CCI 目录未另列序言及结语。
+- 从一段经文进入称义、传福音、圣礼和确据的三信条对读。加入按条次定位、首页四问题、历史时间线及导读与原文双向入口。
+- 三份普世信经另设净读页，提供遮住正文、逐段揭示和 PDF 入口。原有七城地图、圣约研读、讲义和记忆卡仍可进入。
 
 ### v2.0.0 · 2026-12-03
 
