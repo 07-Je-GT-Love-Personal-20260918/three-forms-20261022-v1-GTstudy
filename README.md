@@ -1,12 +1,12 @@
 # 归属于基督 · 三项联合信条研读
 
-**主题：三项联合信条｜时间：2026-12-03（Asia/Taipei）｜版本：v1.9.0｜标识：三项联合信条-20261203-v1.9.0-GTstudy**
+**主题：三项联合信条｜时间：2026-12-03（Asia/Taipei）｜版本：v2.0.0｜标识：三项联合信条-20261203-v2.0.0-GTstudy**
 
 ## 公开访问
 
 - GitHub Pages：https://07-je-gt-love-personal-20260918.github.io/three-forms-20261022-v1-GTstudy/
-- Surge：https://three-forms-20261203-v190-gtstudy.surge.sh
-- Vercel：https://three-forms-20261203-v190-gtstudy.vercel.app
+- Surge：https://three-forms-20261203-v200-gtstudy.surge.sh
+- Vercel：https://three-forms-20261203-v200-gtstudy.vercel.app
 - 源码：https://github.com/07-Je-GT-Love-Personal-20260918/three-forms-20261022-v1-GTstudy
 
 ## 内容与范围
@@ -36,9 +36,9 @@ python -m http.server 8765 --directory dist
 
 - GitHub Pages：推送main后由GitHub Actions发布dist。仓库Pages的构建来源设置为GitHub Actions。
 - Vercel：本版通过已登录的CLI将dist发布至生产环境。旧域名可在本目录运行 `vercel deploy dist --prod --yes --scope abners-projects-6f97a189` 更新；本版公开域名的发布流程见下方 v1.2.0 更新记录。本版没有承诺或配置Vercel Git自动部署。
-- Surge：使用已有登录会话运行 `surge ./dist three-forms-20261201-v160-gtstudy.surge.sh`。后续版本可更换域名版本号。
+- Surge：使用已有登录会话运行 `surge ./dist three-forms-20261203-v200-gtstudy.surge.sh`。后续版本可更换域名版本号。
 - 密钥、密码及登录状态由各平台的登录机制管理。
-- 恢复：切换到版本标签 `v1.0.0-20261022`，检查后重新部署dist。本版恢复标签为 `v1.9.0-20261203`。更新前快照保留在 `v1.8.0-20261202`，旧版 Surge 与 Vercel 域名的版本号为 `v180`。版本更新时修改README、网页版本标记并新增标签。
+- 恢复：切换到版本标签 `v1.0.0-20261022`，检查后重新部署dist。本版恢复标签为 `v2.0.0-20261203`。更新前快照保留在 `v1.9.0-20261203`，旧版 Surge 与 Vercel 的版本域名含 `v190`。版本更新时修改README、网页版本标记并新增标签。
 
 ## v1.1 使用方法与维护
 
@@ -52,6 +52,13 @@ python -m http.server 8765 --directory dist
 - 保留原有三个访问地址，避免书签失效；URL里的20261022/v1为项目创建标识，页面内标识和Git标签表达当前发布版本。
 
 ## 更新记录
+
+### v2.0.0 · 2026-12-03
+
+- 三项联合信条是全站主轴。首页直接从摩西五经开始，66 卷按体裁折叠浏览。每卷的主旨和写作目的并排，展开可读一则原创经文转折，并从 25 种信条主题对读进入三份信条的对应条次。
+- 书架采用纸色、苔绿和赭色，增加 66 个有文本含义的书卷图标及统一的体裁图标。左上角仅显示目录图标。目录覆盖书卷、信条、圣约与历史、地图、原典、讲义和复习，展开的书卷及其小节会置顶。
+- 对照两参考站的书卷分组和章节导航，现以较小的可展开阅读单位承载原有全景、专题和可视化。书架后另列三份信条如何教导、告白与辨明，旧入口继续跳到相应主题。
+- 重建书架运行 `python make_home.py`。源数据为 `data/home-books.json`。三份洁净版、讲义和 CCI 原页链接沿用。
 
 ### v1.9.0 · 2026-12-03
 

@@ -6,27 +6,1007 @@
 <meta name="theme-color" content="#f1f5fa">
 <meta name="description" content="从圣经与圣约出发，按信条、历史和原典四条路线研读欧陆改革宗三项联合信条。">
 <title>归属于基督 · 三项联合信条研读 | GTstudy</title>
-<script src="hub.js"></script>
+<script defer src="hub.js"></script>
+<script defer src="shelf.js"></script>
+<link rel="stylesheet" href="scripture.css">
+<script defer src="scripture-reference.js"></script>
+<script defer src="scripture-popover.js"></script>
 <link rel="stylesheet" href="design-v170.css">
+<link rel="stylesheet" href="edition-v200.css">
 <script defer src="hub-theme.js"></script>
 <script defer src="navigation-icons.js"></script>
 </head>
-<body class="hub-layout">
-<a class="gt-skip" href="#reading-paths">跳到研读路线</a>
-<header class="hub-head" id="home">
-<a class="gt-logo" href="./"><span class="gt-logo-mark"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg></span><span>GTstudy <small>归属于基督</small></span></a>
-<nav class="hub-links" aria-label="首页导航">
-<a href="#reading-paths">研读路线</a>
-<a href="cci.html#official">线上原文</a>
-<button class="gt-icon-button" type="button" data-hub-theme aria-label="切换深浅主题" aria-pressed="false"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#theme"/></svg></button>
+<body class="hub-layout shelf-home">
+<a class="gt-skip" href="#books">跳到书卷概览</a>
+<header class="shelf-nav" id="home">
+<details id="shelf-directory">
+<summary aria-label="打开全站目录" aria-controls="shelf-directory-panel" title="全站目录"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#catalog"/></svg></summary>
+<div class="shelf-directory-panel" id="shelf-directory-panel">
+<nav class="shelf-current" aria-label="当前阅读位置" hidden></nav>
+<nav aria-label="完整研读目录">
+<details open><summary>三项联合信条</summary><ul>
+<li><a href="#forms-desk">三份信条概览</a></li><li><a href="study.html?path=forms#compare">三份信条比较</a></li><li><a href="study.html?path=forms#heidelberg">海德堡要理问答 · 52 主日</a></li><li><a href="study.html?path=forms#belgic">比利时信条 · 37 条</a></li><li><a href="study.html?path=forms#dort">多特信经 · 四个部分</a></li><li><a href="study.html?path=forms#hard">难点与辨析</a></li></ul></details>
+<details><summary>66 卷书架</summary><!-- SHELF-NAV -->
+<details><summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#scroll"/></svg> 摩西五经</summary><ul><li><a href="#book-01">创世记</a></li><li><a href="#book-02">出埃及记</a></li><li><a href="#book-03">利未记</a></li><li><a href="#book-04">民数记</a></li><li><a href="#book-05">申命记</a></li></ul></details>
+<details><summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 旧约历史书</summary><ul><li><a href="#book-06">约书亚记</a></li><li><a href="#book-07">士师记</a></li><li><a href="#book-08">路得记</a></li><li><a href="#book-09">撒母耳记上</a></li><li><a href="#book-10">撒母耳记下</a></li><li><a href="#book-11">列王纪上</a></li><li><a href="#book-12">列王纪下</a></li><li><a href="#book-13">历代志上</a></li><li><a href="#book-14">历代志下</a></li><li><a href="#book-15">以斯拉记</a></li><li><a href="#book-16">尼希米记</a></li><li><a href="#book-17">以斯帖记</a></li></ul></details>
+<details><summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#music"/></svg> 诗歌智慧书</summary><ul><li><a href="#book-18">约伯记</a></li><li><a href="#book-19">诗篇</a></li><li><a href="#book-20">箴言</a></li><li><a href="#book-21">传道书</a></li><li><a href="#book-22">雅歌</a></li></ul></details>
+<details><summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg> 大先知书</summary><ul><li><a href="#book-23">以赛亚书</a></li><li><a href="#book-24">耶利米书</a></li><li><a href="#book-25">耶利米哀歌</a></li><li><a href="#book-26">以西结书</a></li><li><a href="#book-27">但以理书</a></li></ul></details>
+<details><summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 小先知书</summary><ul><li><a href="#book-28">何西阿书</a></li><li><a href="#book-29">约珥书</a></li><li><a href="#book-30">阿摩司书</a></li><li><a href="#book-31">俄巴底亚书</a></li><li><a href="#book-32">约拿书</a></li><li><a href="#book-33">弥迦书</a></li><li><a href="#book-34">那鸿书</a></li><li><a href="#book-35">哈巴谷书</a></li><li><a href="#book-36">西番雅书</a></li><li><a href="#book-37">哈该书</a></li><li><a href="#book-38">撒迦利亚书</a></li><li><a href="#book-39">玛拉基书</a></li></ul></details>
+<details><summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#cross"/></svg> 四福音书</summary><ul><li><a href="#book-40">马太福音</a></li><li><a href="#book-41">马可福音</a></li><li><a href="#book-42">路加福音</a></li><li><a href="#book-43">约翰福音</a></li></ul></details>
+<details><summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 使徒行传</summary><ul><li><a href="#book-44">使徒行传</a></li></ul></details>
+<details><summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 保罗书信</summary><ul><li><a href="#book-45">罗马书</a></li><li><a href="#book-46">哥林多前书</a></li><li><a href="#book-47">哥林多后书</a></li><li><a href="#book-48">加拉太书</a></li><li><a href="#book-49">以弗所书</a></li><li><a href="#book-50">腓立比书</a></li><li><a href="#book-51">歌罗西书</a></li><li><a href="#book-52">帖撒罗尼迦前书</a></li><li><a href="#book-53">帖撒罗尼迦后书</a></li><li><a href="#book-54">提摩太前书</a></li><li><a href="#book-55">提摩太后书</a></li><li><a href="#book-56">提多书</a></li><li><a href="#book-57">腓利门书</a></li></ul></details>
+<details><summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 普通书信</summary><ul><li><a href="#book-58">希伯来书</a></li><li><a href="#book-59">雅各书</a></li><li><a href="#book-60">彼得前书</a></li><li><a href="#book-61">彼得后书</a></li><li><a href="#book-62">约翰一书</a></li><li><a href="#book-63">约翰二书</a></li><li><a href="#book-64">约翰三书</a></li><li><a href="#book-65">犹大书</a></li></ul></details>
+<details><summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#memory"/></svg> 启示录</summary><ul><li><a href="#book-66">启示录</a></li></ul></details>
+<!-- /SHELF-NAV --></details>
+<details><summary>圣经主线与历史</summary><ul><li><a href="journey.html">救赎史六主题</a></li><li><a href="study.html?path=bible#overview">整本圣经总览</a></li><li><a href="study.html?path=bible#covenant">圣约怎样推进</a></li><li><a href="study.html?path=bible#doctrine-lab">四项教义对读</a></li><li><a href="study.html?path=history#history">历史时间线</a></li><li><a href="study.html?path=history#atlas">七城地图</a></li><li><a href="study.html?path=history#culture">区域文化</a></li><li><a href="study.html?path=history#fieldbook">三地历史案例</a></li><li><a href="study.html?path=history#casebook">今日教会应用</a></li></ul></details>
+<details><summary>原典、讲义与复习</summary><ul><li><a href="cci.html#official">CCI 六份线上原文</a></li><li><a href="study.html?path=practice#creeds">三大普世信经及洁净版</a></li><li><a href="courses.html">三套研读讲义</a></li><li><a href="study.html?path=practice#memory">记忆卡</a></li><li><a href="cci.html#themes">CCI 专题研读</a></li><li><a href="cci.html#practice">CCI 交叉研读</a></li><li><a href="cci.html#cciIndex">CCI 全站来源索引</a></li><li><a href="study.html?path=practice#reader">本机手册阅读台</a></li></ul></details>
 </nav>
-</header>
-<main>
+<button class="gt-icon-button" type="button" data-hub-theme aria-label="切换深浅主题" aria-pressed="false"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#theme"/></svg></button>
+</div></details></header>
+<main id="home-content">
+<h1 class="shelf-visually-hidden">整本圣经与三项联合信条研读</h1>
+<section id="books" aria-label="圣经书卷与三项联合信条">
+<!-- SHELF -->
+<details class="shelf-group" id="shelf-torah" data-label="摩西五经" open>
+<summary><h2><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#scroll"/></svg> 摩西五经</h2><span>5 卷</span></summary>
+<div class="shelf-list"><article class="shelf-book" id="book-01">
+  <header class="shelf-book-heading"><h3>创世记 <span class="shelf-mnemonic" role="img" aria-label="创造与应许的起头" title="创造与应许的起头">🌱</span></h3><span class="shelf-era">远古／列祖 → 埃及</span><small data-no-scripture>50 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>万物的起源、罪的起源与恩典之约的起头。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>为圣约群体解释创造、罪、审判、拣选和应许，使他们把自己的民族历史放在神普世救赎计划中。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-01-reading" data-label="创世记">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 受造与堕落</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-01-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">创3:15；12:1–3</p><p>从伊甸的审判到亚伯拉罕的蒙召，叙事把希望系于神所应许的后裔。拣选一族给万族蒙福开路。</p></section>
+      <section id="book-01-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>创造的良善、人的责任和堕落后的无力共同解释为何需要重生。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-3"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 3</small></span></a><a href="study.html?path=forms#bc-14"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 14 条</small></span></a><a href="study.html?path=forms#dort-2-1"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第三／四项 1</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-02">
+  <header class="shelf-book-heading"><h3>出埃及记 <span class="shelf-mnemonic" role="img" aria-label="出埃及过红海" title="出埃及过红海">🌊</span></h3><span class="shelf-era">埃及 → 西奈</span><small data-no-scripture>40 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>神救赎祂的百姓，使他们从奴役进入敬拜。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>说明以色列为何属于耶和华，并教导他们自由的目的不是自我实现，而是按神启示敬拜事奉。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-02-reading" data-label="出埃及记">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 施救在先，顺服随后</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-02-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">出19:4–6；20:2</p><p>西奈立约的次序解释诫命的用途。神先把以色列带出奴役，再教被救的百姓怎样事奉他。</p></section>
+      <section id="book-02-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>从神的施救读到感恩的律法，再查考蒙救赎之人的新生活。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-32"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 32</small></span></a><a href="study.html?path=forms#bc-24"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 24 条</small></span></a><a href="study.html?path=forms#dort-2-16"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第三／四项 16</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-03">
+  <header class="shelf-book-heading"><h3>利未记 <span class="shelf-mnemonic" role="img" aria-label="圣所敬拜与圣洁" title="圣所敬拜与圣洁">🕯️</span></h3><span class="shelf-era">西奈会幕</span><small data-no-scripture>27 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>圣洁的神如何与不洁的百姓同住。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>教导百姓神的圣洁不是抽象概念，而是决定敬拜、身体、家庭、社会公义和时间节奏的现实。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-03-reading" data-label="利未记">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 借中保亲近神</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-03-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">利16:15–22；19:1–18</p><p>赎罪日把罪的洁净与除去并列。随后圣洁的要求进入收割、司法与邻舍关系，贯通敬拜和生活。</p></section>
+      <section id="book-03-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>循祭司、献祭和敬拜追到基督一次献上的功效，再思考教会如何亲近神。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-15"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 15</small></span></a><a href="study.html?path=forms#bc-21"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 21 条</small></span></a><a href="study.html?path=forms#dort-1-2"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第二项 2</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-04">
+  <header class="shelf-book-heading"><h3>民数记 <span class="shelf-mnemonic" role="img" aria-label="旷野安营和行程" title="旷野安营和行程">⛺</span></h3><span class="shelf-era">西奈 → 摩押</span><small data-no-scripture>36 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>旷野中的不信与神持守圣约的信实。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>警戒圣约群体不要把外在身份当作自动保障，并鼓励新一代相信神的应许。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-04-reading" data-label="民数记">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 人怎样回转</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-04-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">民14:20–35；26:63–65</p><p>前后两次数点围绕旷野一代的失败。神对不信施行审判，也保全应许，继续带领下一代。</p></section>
+      <section id="book-04-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>经文中的命令揭露需要，也显明神主动使人相信并甘愿顺服。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-7"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 7</small></span></a><a href="study.html?path=forms#bc-22"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 22 条</small></span></a><a href="study.html?path=forms#dort-2-14"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第三／四项 14</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-05">
+  <header class="shelf-book-heading"><h3>申命记 <span class="shelf-mnemonic" role="img" aria-label="摩押平原重申圣约" title="摩押平原重申圣约">📜</span></h3><span class="shelf-era">摩押 · 进地前</span><small data-no-scripture>34 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>圣约更新：记念恩典，专心爱神，顺服进入应许。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>防止百姓进地后忘记耶和华，警戒他们不可效法迦南偶像，提醒祝福与咒诅的圣约后果。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-05-reading" data-label="申命记">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 律法与感恩</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-05-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">申6:4–9；30:1–10</p><p>摩押的训诲把全心爱神传给下一代，也预见以色列背约。未来的归回有赖神改变百姓的心。</p></section>
+      <section id="book-05-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>区分义的根据和蒙恩后的顺服，就能在同一福音里认真读律法。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-44"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 44</small></span></a><a href="study.html?path=forms#bc-24"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 24 条</small></span></a><a href="study.html?path=forms#dort-2-16"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第三／四项 16</small></span></a></div></section>
+    </div>
+  </details>
+</article></div></details>
+<details class="shelf-group" id="shelf-history" data-label="旧约历史书">
+<summary><h2><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 旧约历史书</h2><span>12 卷</span></summary>
+<div class="shelf-list"><article class="shelf-book" id="book-06">
+  <header class="shelf-book-heading"><h3>约书亚记 <span class="shelf-mnemonic" role="img" aria-label="耶利哥城墙倒塌" title="耶利哥城墙倒塌">🧱</span></h3><span class="shelf-era">约旦河 → 迦南</span><small data-no-scripture>24 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>神信实成就应许，把产业赐给百姓。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>鼓励以色列凭信顺服，说明得地不是军事天才，而是神按约赐产业。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-06-reading" data-label="约书亚记">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 应许与产业</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-06-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">书21:43–45；24:14–28</p><p>土地分配证明神履行应许，示剑立约则要求得地的人忠心事奉。恩赐与责任在结尾相接。</p></section>
+      <section id="book-06-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>区分历史中已经领受的恩赐，以及在基督里展开的福与产业。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-19"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 19</small></span></a><a href="study.html?path=forms#bc-17"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 17 条</small></span></a><a href="study.html?path=forms#dort-0-7"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第一项 7</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-07">
+  <header class="shelf-book-heading"><h3>士师记 <span class="shelf-mnemonic" role="img" aria-label="士师兴起与拯救" title="士师兴起与拯救">⚖️</span></h3><span class="shelf-era">进地后 · 支派时代</span><small data-no-scripture>21 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>没有王的时代，人任意而行，显明对义君王的需要。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>解释王国兴起前的属灵混乱，并揭示周期性的犯罪、压迫、呼求、拯救仍不能根治人心。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-07-reading" data-label="士师记">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 人怎样回转</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-07-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">士2:10–19；21:25</p><p>士师兴起带来短暂拯救，下一代再失落。结尾要求读者追问什么样的王能使百姓敬畏神。</p></section>
+      <section id="book-07-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>经文中的命令揭露需要，也显明神主动使人相信并甘愿顺服。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-7"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 7</small></span></a><a href="study.html?path=forms#bc-22"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 22 条</small></span></a><a href="study.html?path=forms#dort-2-14"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第三／四项 14</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-08">
+  <header class="shelf-book-heading"><h3>路得记 <span class="shelf-mnemonic" role="img" aria-label="路得在波阿斯田里拾穗" title="路得在波阿斯田里拾穗">🌾</span></h3><span class="shelf-era">士师时代 · 伯利恒／摩押</span><small data-no-scripture>4 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>在黑暗士师时代，神以护理和至近亲属救赎保存弥赛亚线。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>显明神的恩典越过民族边界，借平凡忠诚成就王国与弥赛亚应许。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-08-reading" data-label="路得记">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 神召聚一群百姓</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-08-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">得1:16–17；4:13–22</p><p>路得的委身进入伯利恒日常劳作和亲属责任。神借这些寻常行动保全家族，并使故事进入大卫家谱。</p></section>
+      <section id="book-08-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>神的拯救使人同属基督。以福音、圣礼和彼此责任查验今日的群体生活。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-21"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 21</small></span></a><a href="study.html?path=forms#bc-27"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 27 条</small></span></a><a href="study.html?path=forms#dort-2-17"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第三／四项 17</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-09">
+  <header class="shelf-book-heading"><h3>撒母耳记上 <span class="shelf-mnemonic" role="img" aria-label="撒母耳膏立君王" title="撒母耳膏立君王">🫙</span></h3><span class="shelf-era">王国初期 · 撒母耳／扫罗</span><small data-no-scripture>31 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>神废弃人眼中的王，兴起合祂心意的大卫。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>解释君王制度的属灵意义：王权若不伏在神话语之下，就成为偶像和压迫。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-09-reading" data-label="撒母耳记上">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 君王与永恒国度</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-09-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">撒上8:4–22；16:6–13</p><p>以色列求列国式的王，撒母耳受命膏神所拣选的人。王的资格须从神所看重的心与顺服来衡量。</p></section>
+      <section id="book-09-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>以基督先知、祭司、君王的职分辨认历史王权中的应许、缺失和成全。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-12"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 12</small></span></a><a href="study.html?path=forms#bc-26"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 26 条</small></span></a><a href="study.html?path=forms#dort-0-7"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第一项 7</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-10">
+  <header class="shelf-book-heading"><h3>撒母耳记下 <span class="shelf-mnemonic" role="img" aria-label="大卫王权与神的应许" title="大卫王权与神的应许">👑</span></h3><span class="shelf-era">大卫王朝 · 希伯仑／耶路撒冷</span><small data-no-scripture>24 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>大卫之约确立弥赛亚君王盼望，同时暴露最好的地上王仍需要救赎。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>展示神如何建立王国，同时警戒君王也在律法之下，罪会带来真实后果。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-10-reading" data-label="撒母耳记下">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 君王与永恒国度</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-10-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">撒下7:8–16；12:7–13</p><p>大卫蒙应许，也因犯罪受先知责备。王朝得保全的根据在神的信实，王本人仍须认罪。</p></section>
+      <section id="book-10-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>以基督先知、祭司、君王的职分辨认历史王权中的应许、缺失和成全。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-12"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 12</small></span></a><a href="study.html?path=forms#bc-26"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 26 条</small></span></a><a href="study.html?path=forms#dort-0-7"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第一项 7</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-11">
+  <header class="shelf-book-heading"><h3>列王纪上 <span class="shelf-mnemonic" role="img" aria-label="所罗门建殿与王国分裂" title="所罗门建殿与王国分裂">🏛️</span></h3><span class="shelf-era">所罗门 → 分裂约前930 → 亚哈</span><small data-no-scripture>22 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>所罗门荣耀达到高峰后，王国因偶像和背约走向分裂。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>解释以色列为何从兴盛转为分裂，并证明圣约咒诅不是偶然政治失败。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-11-reading" data-label="列王纪上">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 借中保亲近神</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-11-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">王上8:27–30；11:9–13</p><p>圣殿祷告承认天地尚不足容神，神却垂听祈求。所罗门的背约说明圣殿生活须有对神的忠心。</p></section>
+      <section id="book-11-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>循祭司、献祭和敬拜追到基督一次献上的功效，再思考教会如何亲近神。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-15"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 15</small></span></a><a href="study.html?path=forms#bc-21"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 21 条</small></span></a><a href="study.html?path=forms#dort-1-2"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第二项 2</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-12">
+  <header class="shelf-book-heading"><h3>列王纪下 <span class="shelf-mnemonic" role="img" aria-label="背约、城破与被掳" title="背约、城破与被掳">🏚️</span></h3><span class="shelf-era">北国亡前722/721；王掳597；城毁587/586</span><small data-no-scripture>25 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>长期背约带来被掳审判，但大卫家仍被神保留盼望。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>说明亡国原因不是军事实力不足，而是偶像、暴力、不义和拒绝先知。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-12-reading" data-label="列王纪下">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 保守、复活与成全</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-12-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">王下17:7–23；25:27–30</p><p>北国覆灭的解释列举长期背约，书末犹大王得释放却留下大卫家仍可盼望的线索。</p></section>
+      <section id="book-12-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>信徒按神的应许等候身体得赎，并在试炼中持守福音。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-22"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 22</small></span></a><a href="study.html?path=forms#bc-37"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 37 条</small></span></a><a href="study.html?path=forms#dort-3-8"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第五项 8</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-13">
+  <header class="shelf-book-heading"><h3>历代志上 <span class="shelf-mnemonic" role="img" aria-label="家谱、大卫家与敬拜秩序" title="家谱、大卫家与敬拜秩序">🌳</span></h3><span class="shelf-era">归回群体回读大卫</span><small data-no-scripture>29 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>从大卫家谱与敬拜秩序重建归回群体的身份。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>用家谱和大卫叙事告诉余民：神没有忘记祂的应许，敬拜仍是共同体中心。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-13-reading" data-label="历代志上">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 借中保亲近神</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-13-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">代上17:11–14；29:10–17</p><p>大卫之约和预备圣殿同属神的国。会众所献的首先来自神，王与百姓一起在恩赐中敬拜。</p></section>
+      <section id="book-13-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>循祭司、献祭和敬拜追到基督一次献上的功效，再思考教会如何亲近神。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-15"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 15</small></span></a><a href="study.html?path=forms#bc-21"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 21 条</small></span></a><a href="study.html?path=forms#dort-1-2"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第二项 2</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-14">
+  <header class="shelf-book-heading"><h3>历代志下 <span class="shelf-mnemonic" role="img" aria-label="圣殿、王权与敬拜改革" title="圣殿、王权与敬拜改革">🕍</span></h3><span class="shelf-era">所罗门 → 毁城 → 古列诏令</span><small data-no-scripture>36 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>圣殿、王权与改革的历史说明百姓需要更深更新。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>鼓励余民在小日子中忠心敬拜，知道神仍按约垂听悔改者。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-14-reading" data-label="历代志下">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 借中保亲近神</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-14-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">代下36:15–23</p><p>先知警告被拒与古列诏书相连。被掳显明神按约审判，归回应验神仍保守自己的话。</p></section>
+      <section id="book-14-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>循祭司、献祭和敬拜追到基督一次献上的功效，再思考教会如何亲近神。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-15"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 15</small></span></a><a href="study.html?path=forms#bc-21"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 21 条</small></span></a><a href="study.html?path=forms#dort-1-2"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第二项 2</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-15">
+  <header class="shelf-book-heading"><h3>以斯拉记 <span class="shelf-mnemonic" role="img" aria-label="归回重建圣殿" title="归回重建圣殿">🏗️</span></h3><span class="shelf-era">归回；殿成约前516/515；以斯拉约458</span><small data-no-scripture>10 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>归回、重建圣殿与恢复律法中心的群体生活。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>记录神如何信实带回百姓，并指出圣殿重建后仍需律法更新与分别为圣。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-15-reading" data-label="以斯拉记">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 神借圣道教导</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-15-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">拉3:10–13；7:10</p><p>重建带来喜乐与哭泣，后来以斯拉查考、遵行并教导律法。归回的群体需要敬拜和教导一起恢复。</p></section>
+      <section id="book-15-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>先听文本自身的论证，再查验圣道怎样产生信心、纠正误解并养育教会。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-25"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 25</small></span></a><a href="study.html?path=forms#bc-7"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 7 条</small></span></a><a href="study.html?path=forms#dort-2-17"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第三／四项 17</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-16">
+  <header class="shelf-book-heading"><h3>尼希米记 <span class="shelf-mnemonic" role="img" aria-label="修筑耶路撒冷城墙" title="修筑耶路撒冷城墙">🔨</span></h3><span class="shelf-era">建墙约前445/444 · 波斯犹大省</span><small data-no-scripture>13 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>重建城墙，更重建圣约群体的秩序与敬拜。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>显明神的城和百姓在敌对中可被重建，但持续忠心需要不住改革。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-16-reading" data-label="尼希米记">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 神召聚一群百姓</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-16-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">尼8:8–12；13:23–31</p><p>宣读并讲明律法使百姓理解、欢庆。结尾再显旧病，说明群体更新需要持久的警醒与恩典。</p></section>
+      <section id="book-16-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>神的拯救使人同属基督。以福音、圣礼和彼此责任查验今日的群体生活。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-21"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 21</small></span></a><a href="study.html?path=forms#bc-27"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 27 条</small></span></a><a href="study.html?path=forms#dort-2-17"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第三／四项 17</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-17">
+  <header class="shelf-book-heading"><h3>以斯帖记 <span class="shelf-mnemonic" role="img" aria-label="王的印戒与护民诏书" title="王的印戒与护民诏书">💍</span></h3><span class="shelf-era">波斯帝国 · 书珊</span><small data-no-scripture>10 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>神隐藏的护理保存祂的百姓。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>解释普珥节来源，并安慰散居百姓：即使看不见明显神迹，神仍按约保守。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-17-reading" data-label="以斯帖记">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 护理与人的责任</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-17-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">斯4:13–16；9:20–28</p><p>以斯帖承担代价，为同胞求情。普珥节把幸免记入群体生活，促人思考神怎样借人的责任护理。</p></section>
+      <section id="book-17-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>神的护理与人的真实行动同在。称谢神的保守，也辨认人物该负责的行动。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-10"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 10</small></span></a><a href="study.html?path=forms#bc-13"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 13 条</small></span></a><a href="study.html?path=forms#dort-3-7"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第五项 7</small></span></a></div></section>
+    </div>
+  </details>
+</article></div></details>
+<details class="shelf-group" id="shelf-wisdom" data-label="诗歌智慧书">
+<summary><h2><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#music"/></svg> 诗歌智慧书</h2><span>5 卷</span></summary>
+<div class="shelf-list"><article class="shelf-book" id="book-18">
+  <header class="shelf-book-heading"><h3>约伯记 <span class="shelf-mnemonic" role="img" aria-label="神从旋风中回答约伯" title="神从旋风中回答约伯">🌪️</span></h3><span class="shelf-era">乌斯 · 年代未定</span><small data-no-scripture>42 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>义人受苦揭露因果报应论的局限，并呼召人在神主权前敬畏。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>纠正机械的报应神学，教导义人在无法解释的苦难中仍可向神呼求而不弃绝神。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-18-reading" data-label="约伯记">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 护理与人的责任</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-18-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">伯42:1–8</p><p>约伯从追问转向认识神。神也责备朋友，说明承认神有主权可与拒绝轻率归咎受苦者同时成立。</p></section>
+      <section id="book-18-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>神的护理与人的真实行动同在。称谢神的保守，也辨认人物该负责的行动。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-10"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 10</small></span></a><a href="study.html?path=forms#bc-13"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 13 条</small></span></a><a href="study.html?path=forms#dort-3-7"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第五项 7</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-19">
+  <header class="shelf-book-heading"><h3>诗篇 <span class="shelf-mnemonic" role="img" aria-label="以诗歌祷告、哀诉和赞美" title="以诗歌祷告、哀诉和赞美">🎶</span></h3><span class="shelf-era">多时期诗集 · 以色列／锡安</span><small data-no-scripture>150 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>圣约百姓在神面前祷告、哀哭、赞美与盼望弥赛亚君王。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>教导神的百姓如何在所有处境中向神说话，并以赞美为终点。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-19-reading" data-label="诗篇">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 借中保亲近神</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-19-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">诗2:7–12；72:17–19</p><p>王篇把列国、受膏者和遍地蒙福的盼望连在一起。读各篇时，再分辨具体君王处境与更远的应许。</p></section>
+      <section id="book-19-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>循祭司、献祭和敬拜追到基督一次献上的功效，再思考教会如何亲近神。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-15"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 15</small></span></a><a href="study.html?path=forms#bc-21"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 21 条</small></span></a><a href="study.html?path=forms#dort-1-2"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第二项 2</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-20">
+  <header class="shelf-book-heading"><h3>箴言 <span class="shelf-mnemonic" role="img" aria-label="智慧比宝物更珍贵" title="智慧比宝物更珍贵">💎</span></h3><span class="shelf-era">智慧集成 · 宫廷与日常</span><small data-no-scripture>31 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>敬畏耶和华是智慧生活的开端。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>训练百姓分辨智慧与愚昧，使信仰进入言语、金钱、性、工作、友情、权力与家庭。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-20-reading" data-label="箴言">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 智慧进入日常</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-20-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">箴1:7；31:8–9</p><p>敬畏耶和华为智慧定方向。结尾弱者所需的公义让读者检验智慧怎样进入言语、权力和日常判断。</p></section>
+      <section id="book-20-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>把敬畏放进判断与生活，再追问新生命的果子在哪里可见。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-33"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 33</small></span></a><a href="study.html?path=forms#bc-24"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 24 条</small></span></a><a href="study.html?path=forms#dort-2-16"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第三／四项 16</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-21">
+  <header class="shelf-book-heading"><h3>传道书 <span class="shelf-mnemonic" role="img" aria-label="凡事有时与日光之下" title="凡事有时与日光之下">⌛</span></h3><span class="shelf-era">智慧反思 · 年代有讨论</span><small data-no-scripture>12 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>日光之下若离开神，一切成就都归于虚空。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>揭露受造之物不能承载终极意义，呼召人敬畏神并在祂所赐日常中感恩。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-21-reading" data-label="传道书">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 智慧进入日常</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-21-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">传3:9–15；12:13–14</p><p>人能看见时序，却无法穷尽神的作为。结尾的敬畏和审判给有限人生一个可遵行的方向。</p></section>
+      <section id="book-21-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>把敬畏放进判断与生活，再追问新生命的果子在哪里可见。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-33"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 33</small></span></a><a href="study.html?path=forms#bc-24"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 24 条</small></span></a><a href="study.html?path=forms#dort-2-16"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第三／四项 16</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-22">
+  <header class="shelf-book-heading"><h3>雅歌 <span class="shelf-mnemonic" role="img" aria-label="良人与佳偶的爱情诗" title="良人与佳偶的爱情诗">🌹</span></h3><span class="shelf-era">婚恋诗歌 · 以色列乡野</span><small data-no-scripture>8 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>圣约框架中受造爱情的美好、忠贞与渴慕。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>保护爱情免于粗俗化或属灵化过度，教导爱在神秩序中是美善而强烈的。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-22-reading" data-label="雅歌">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 忠诚与圣洁</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-22-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">歌2:7；8:6–7</p><p>全卷从等待、寻找读到爱的坚贞。先听诗歌对相爱双方的真实见证，再谨慎联想到圣约中的忠诚。</p></section>
+      <section id="book-22-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>从婚姻与忠诚的实际责任进入教会伦理，留意经文原有文体和意象。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-41"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 41</small></span></a><a href="study.html?path=forms#bc-24"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 24 条</small></span></a><a href="study.html?path=forms#dort-2-16"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第三／四项 16</small></span></a></div></section>
+    </div>
+  </details>
+</article></div></details>
+<details class="shelf-group" id="shelf-major" data-label="大先知书">
+<summary><h2><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg> 大先知书</h2><span>5 卷</span></summary>
+<div class="shelf-list"><article class="shelf-book" id="book-23">
+  <header class="shelf-book-heading"><h3>以赛亚书 <span class="shelf-mnemonic" role="img" aria-label="坛上的红炭洁净先知" title="坛上的红炭洁净先知">♨️</span></h3><span class="shelf-era">前8世纪犹大 → 被掳／归回展望</span><small data-no-scripture>66 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>圣者审判罪恶，又借受苦仆人带来救恩与新创造。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>呼召犹大信靠圣者而非强权联盟，并宣告神将在审判后亲自施行救恩。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-23-reading" data-label="以赛亚书">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 中保、赎罪与接纳</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-23-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">赛6:1–8；53:4–12；65:17–25</p><p>圣洁的神洁净并差遣先知，受苦仆人承担罪，末了展开更新的世界。三段把审判与救赎连在一起。</p></section>
+      <section id="book-23-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>把基督的位格、所献的祭和信徒所得的益处放在同一论证里。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-6"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 6</small></span></a><a href="study.html?path=forms#bc-21"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 21 条</small></span></a><a href="study.html?path=forms#dort-1-8"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第二项 8</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-24">
+  <header class="shelf-book-heading"><h3>耶利米书 <span class="shelf-mnemonic" role="img" aria-label="窑匠与泥器" title="窑匠与泥器">🏺</span></h3><span class="shelf-era">约西亚 → 前587/586毁城及其后</span><small data-no-scripture>52 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>背约的犹大必受审判，但神应许新约和更新的心。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>揭露虚假安全感，尤其是把圣殿当护身符；同时在被掳阴影中给出新约盼望。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-24-reading" data-label="耶利米书">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 应许更新内心</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-24-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">耶7:1–15；31:31–34</p><p>圣殿讲论揭穿凭建筑寻求安全的幻想。新约应许则照顾深处的问题：神赦罪并把律法写在心上。</p></section>
+      <section id="book-24-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>罪得赦免和新生命都来自神。圣约的恩典使人从内心甘愿回应。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-20"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 20</small></span></a><a href="study.html?path=forms#bc-24"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 24 条</small></span></a><a href="study.html?path=forms#dort-2-12"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第三／四项 12</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-25">
+  <header class="shelf-book-heading"><h3>耶利米哀歌 <span class="shelf-mnemonic" role="img" aria-label="为耶路撒冷落泪" title="为耶路撒冷落泪">💧</span></h3><span class="shelf-era">前587/586毁城后的哀歌</span><small data-no-scripture>5 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>在圣城废墟中承认罪、哀哭审判，并抓住神不止息的怜悯。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>给受审判的群体一种合乎信仰的哀哭语言，使他们在废墟中转向神。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-25-reading" data-label="耶利米哀歌">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 保守、复活与成全</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-25-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">哀1:1–5；3:19–33</p><p>城的哀歌容许悲痛发声，也在困苦中记起神的怜悯。盼望在真实的哀诉里面产生。</p></section>
+      <section id="book-25-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>信徒按神的应许等候身体得赎，并在试炼中持守福音。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-22"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 22</small></span></a><a href="study.html?path=forms#bc-37"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 37 条</small></span></a><a href="study.html?path=forms#dort-3-8"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第五项 8</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-26">
+  <header class="shelf-book-heading"><h3>以西结书 <span class="shelf-mnemonic" role="img" aria-label="枯骨复生与归回应许" title="枯骨复生与归回应许">🦴</span></h3><span class="shelf-era">前597被掳后 · 巴比伦</span><small data-no-scripture>48 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>神的荣耀离开被玷污的圣殿，又应许赐新心、新灵和复兴同住。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>破除被掳者对耶路撒冷的虚假盼望，并宣告神将在列国中显明自己的名。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-26-reading" data-label="以西结书">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 应许更新内心</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-26-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">结10:18–22；36:22–28；43:1–7</p><p>神的荣耀离开污秽的城。赐新心与灵的应许解释了归回之民为何能够重新迎接神的临在。</p></section>
+      <section id="book-26-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>罪得赦免和新生命都来自神。圣约的恩典使人从内心甘愿回应。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-20"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 20</small></span></a><a href="study.html?path=forms#bc-24"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 24 条</small></span></a><a href="study.html?path=forms#dort-2-12"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第三／四项 12</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-27">
+  <header class="shelf-book-heading"><h3>但以理书 <span class="shelf-mnemonic" role="img" aria-label="但以理在狮子坑" title="但以理在狮子坑">🦁</span></h3><span class="shelf-era">叙事：巴比伦 → 波斯</span><small data-no-scripture>12 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>列国兴衰中，至高神掌权，并把永恒国度赐给人子。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>坚固流亡百姓，使他们在异教权势中忠心，等候神最终审判与国度。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-27-reading" data-label="但以理书">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 君王与永恒国度</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-27-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">但2:44–45；7:13–14</p><p>列国权势有期限，人子所得的国权长存。异象因此支持身处帝国的信徒敬虔忍耐。</p></section>
+      <section id="book-27-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>以基督先知、祭司、君王的职分辨认历史王权中的应许、缺失和成全。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-12"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 12</small></span></a><a href="study.html?path=forms#bc-26"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 26 条</small></span></a><a href="study.html?path=forms#dort-0-7"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第一项 7</small></span></a></div></section>
+    </div>
+  </details>
+</article></div></details>
+<details class="shelf-group" id="shelf-minor" data-label="小先知书">
+<summary><h2><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 小先知书</h2><span>12 卷</span></summary>
+<div class="shelf-list"><article class="shelf-book" id="book-28">
+  <header class="shelf-book-heading"><h3>何西阿书 <span class="shelf-mnemonic" role="img" aria-label="背约之爱与神的呼召" title="背约之爱与神的呼召">💔</span></h3><span class="shelf-era">北国末期 · 亚述压力</span><small data-no-scripture>14 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>淫乱的以色列背约，神却以坚贞慈爱呼唤归回。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>揭露北国对巴力和强权的依赖，呼召他们认识耶和华的慈爱。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-28-reading" data-label="何西阿书">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 怜悯与传福音</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-28-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">何2:14–23；11:1–9</p><p>婚姻与父子意象让背约与怜悯都有重量。恢复由神主动施行，并带来重新认识他。</p></section>
+      <section id="book-28-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>神施怜悯，也命教会向万民宣告福音的应许和悔改的呼召。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-7"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 7</small></span></a><a href="study.html?path=forms#bc-17"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 17 条</small></span></a><a href="study.html?path=forms#dort-1-5"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第二项 5</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-29">
+  <header class="shelf-book-heading"><h3>约珥书 <span class="shelf-mnemonic" role="img" aria-label="蝗灾、悔改与耶和华的日子" title="蝗灾、悔改与耶和华的日子">🦗</span></h3><span class="shelf-era">蝗灾 · 年代未定</span><small data-no-scripture>3 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>灾害预示耶和华的日子，并应许圣灵浇灌。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>呼召全民禁食悔改，认识眼前灾难是更大审判的预演。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-29-reading" data-label="约珥书">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 神召聚一群百姓</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-29-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">珥2:12–17；2:28–32</p><p>呼吁撕裂心肠先于圣灵浇灌的应许。耶和华的日子同时唤起悔改、祷告与求告主名的盼望。</p></section>
+      <section id="book-29-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>神的拯救使人同属基督。以福音、圣礼和彼此责任查验今日的群体生活。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-21"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 21</small></span></a><a href="study.html?path=forms#bc-27"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 27 条</small></span></a><a href="study.html?path=forms#dort-2-17"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第三／四项 17</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-30">
+  <header class="shelf-book-heading"><h3>阿摩司书 <span class="shelf-mnemonic" role="img" aria-label="铅垂线衡量以色列" title="铅垂线衡量以色列">📏</span></h3><span class="shelf-era">耶罗波安二世 · 北国繁荣</span><small data-no-scripture>9 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>神憎恶敬拜与公义脱节的宗教繁荣。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>拆穿繁荣神学和民族特权，宣告耶和华是审判列国也审判以色列的主。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-30-reading" data-label="阿摩司书">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 公义与归回</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-30-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">摩5:21–24；9:11–15</p><p>祭礼和歌声须与公平同行。大卫帐幕重建的应许把审判后的希望放在神恢复国度的作为上。</p></section>
+      <section id="book-30-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>审判揭开罪的后果，赦免与悔改在同一救赎故事中带来归回。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-4"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 4</small></span></a><a href="study.html?path=forms#bc-20"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 20 条</small></span></a><a href="study.html?path=forms#dort-0-1"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第一项 1</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-31">
+  <header class="shelf-book-heading"><h3>俄巴底亚书 <span class="shelf-mnemonic" role="img" aria-label="以东凭山势自夸" title="以东凭山势自夸">⛰️</span></h3><span class="shelf-era">以东／耶路撒冷 · 年代有讨论</span><small data-no-scripture>1 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>以东因骄傲和幸灾乐祸受审，耶和华的国终必得胜。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>安慰受害的犹大，宣告神看见列国对祂百姓的暴行。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-31-reading" data-label="俄巴底亚书">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 公义与归回</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-31-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">俄1:10–15；1:21</p><p>以东对兄弟的暴行被放在耶和华的日子下审问。结尾把最后的统治交还给神。</p></section>
+      <section id="book-31-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>审判揭开罪的后果，赦免与悔改在同一救赎故事中带来归回。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-4"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 4</small></span></a><a href="study.html?path=forms#bc-20"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 20 条</small></span></a><a href="study.html?path=forms#dort-0-1"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第一项 1</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-32">
+  <header class="shelf-book-heading"><h3>约拿书 <span class="shelf-mnemonic" role="img" aria-label="大鱼与给尼尼微的使命" title="大鱼与给尼尼微的使命">🐟</span></h3><span class="shelf-era">约拿／尼尼微 · 前8世纪背景</span><small data-no-scripture>4 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>神的怜悯临到外邦仇敌，也暴露先知狭隘的心。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>揭露神百姓可能比外邦人更不明白恩典，呼召他们与神的怜悯同心。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-32-reading" data-label="约拿书">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 怜悯与传福音</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-32-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">拿3:5–10；4:9–11</p><p>尼尼微人在警告下回转，神转意施怜悯。结尾的问题使读者同先知一起反省自己怎样看待仇敌。</p></section>
+      <section id="book-32-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>神施怜悯，也命教会向万民宣告福音的应许和悔改的呼召。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-7"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 7</small></span></a><a href="study.html?path=forms#bc-17"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 17 条</small></span></a><a href="study.html?path=forms#dort-1-5"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第二项 5</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-33">
+  <header class="shelf-book-heading"><h3>弥迦书 <span class="shelf-mnemonic" role="img" aria-label="存谦卑的心与神同行" title="存谦卑的心与神同行">👣</span></h3><span class="shelf-era">前8世纪 · 犹大／两都</span><small data-no-scripture>7 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>神审判腐败领袖，却应许伯利恒君王牧养余民。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>控诉领袖剥削、宗教买卖和社会不义，同时安慰余民。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-33-reading" data-label="弥迦书">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 公义与归回</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-33-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">弥3:9–12；5:2–5；6:6–8</p><p>败坏的领袖使锡安面临审判，伯利恒牧者带来平安。百姓被召在公义、慈爱和谦卑里回应。</p></section>
+      <section id="book-33-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>审判揭开罪的后果，赦免与悔改在同一救赎故事中带来归回。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-4"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 4</small></span></a><a href="study.html?path=forms#bc-20"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 20 条</small></span></a><a href="study.html?path=forms#dort-0-1"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第一项 1</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-34">
+  <header class="shelf-book-heading"><h3>那鸿书 <span class="shelf-mnemonic" role="img" aria-label="尼尼微的审判与覆灭" title="尼尼微的审判与覆灭">🏹</span></h3><span class="shelf-era">挪亚们失陷约前664/663 → 尼尼微亡612</span><small data-no-scripture>3 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>尼尼微虽曾悔改，后来的暴虐仍必在神公义下倾覆。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>安慰受压迫的犹大，让他们知道耶和华不容暴力帝国永远夸胜。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-34-reading" data-label="那鸿书">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 护理与人的责任</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-34-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">鸿1:2–7；3:1–7</p><p>从一座流血之城读神为遭压迫者所作的审判。阅读时分辨神的公义与人自行报复。</p></section>
+      <section id="book-34-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>神的护理与人的真实行动同在。称谢神的保守，也辨认人物该负责的行动。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-10"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 10</small></span></a><a href="study.html?path=forms#bc-13"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 13 条</small></span></a><a href="study.html?path=forms#dort-3-7"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第五项 7</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-35">
+  <header class="shelf-book-heading"><h3>哈巴谷书 <span class="shelf-mnemonic" role="img" aria-label="先知站在守望台等候回答" title="先知站在守望台等候回答">🗼</span></h3><span class="shelf-era">南国末期 · 巴比伦兴起</span><small data-no-scripture>3 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>义人因信得生，在困惑中等候神公义。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>教导信徒在看不懂神治理时，不是放弃信仰，而是凭信站岗等候。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-35-reading" data-label="哈巴谷书">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 人怎样回转</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-35-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">哈1:2–4；2:4；3:17–19</p><p>先知从不义的疑问走向凭信等待。末尾的喜乐与匮乏同在，给会众一幅实际的信靠图景。</p></section>
+      <section id="book-35-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>经文中的命令揭露需要，也显明神主动使人相信并甘愿顺服。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-7"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 7</small></span></a><a href="study.html?path=forms#bc-22"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 22 条</small></span></a><a href="study.html?path=forms#dort-2-14"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第三／四项 14</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-36">
+  <header class="shelf-book-heading"><h3>西番雅书 <span class="shelf-mnemonic" role="img" aria-label="神聚集谦卑的余民" title="神聚集谦卑的余民">🫂</span></h3><span class="shelf-era">约西亚时期 · 犹大</span><small data-no-scripture>3 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>耶和华的日子带来普世审判，也洁净余民使神欢呼喜乐。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>警告百姓不要以为神不会降祸，并呼召谦卑人寻求耶和华。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-36-reading" data-label="西番雅书">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 公义与归回</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-36-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">番1:7–18；3:12–17</p><p>审判从耶路撒冷起，净化后的余民受邀欢喜。余民的特征是谦卑投靠耶和华。</p></section>
+      <section id="book-36-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>审判揭开罪的后果，赦免与悔改在同一救赎故事中带来归回。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-4"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 4</small></span></a><a href="study.html?path=forms#bc-20"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 20 条</small></span></a><a href="study.html?path=forms#dort-0-1"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第一项 1</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-37">
+  <header class="shelf-book-heading"><h3>哈该书 <span class="shelf-mnemonic" role="img" aria-label="上山取木料重建圣殿" title="上山取木料重建圣殿">🪚</span></h3><span class="shelf-era">前520年 · 波斯犹大省</span><small data-no-scripture>2 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>归回百姓必须重排优先次序，先求神的殿与荣耀。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>激励所罗巴伯、约书亚和百姓恢复建殿，重新以神荣耀为中心。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-37-reading" data-label="哈该书">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 借中保亲近神</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-37-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">该1:2–11；2:6–9</p><p>重建圣殿暴露归回之民的优先次序。将来的荣耀由神赐下，现今的回应是认真建造。</p></section>
+      <section id="book-37-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>循祭司、献祭和敬拜追到基督一次献上的功效，再思考教会如何亲近神。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-15"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 15</small></span></a><a href="study.html?path=forms#bc-21"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 21 条</small></span></a><a href="study.html?path=forms#dort-1-2"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第二项 2</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-38">
+  <header class="shelf-book-heading"><h3>撒迦利亚书 <span class="shelf-mnemonic" role="img" aria-label="四匹马与先知的异象" title="四匹马与先知的异象">🐎</span></h3><span class="shelf-era">前520年起 · 归回群体</span><small data-no-scripture>14 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>异象中显明神记念归回余民，并应许君王祭司弥赛亚。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>安慰灰心的余民：眼前微小工程属于神更大的末世计划。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-38-reading" data-label="撒迦利亚书">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 君王与永恒国度</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-38-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">亚4:6–10；9:9–10</p><p>重建依靠神的灵，谦卑君王的统治扩展到列国。微小的工作与广阔的盼望由神的行动相连。</p></section>
+      <section id="book-38-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>以基督先知、祭司、君王的职分辨认历史王权中的应许、缺失和成全。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-12"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 12</small></span></a><a href="study.html?path=forms#bc-26"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 26 条</small></span></a><a href="study.html?path=forms#dort-0-7"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第一项 7</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-39">
+  <header class="shelf-book-heading"><h3>玛拉基书 <span class="shelf-mnemonic" role="img" aria-label="公义的日头兴起" title="公义的日头兴起">☀️</span></h3><span class="shelf-era">归回后 · 圣殿已运行</span><small data-no-scripture>4 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>旧约以责备冷淡敬拜和盼望主的使者作结。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>用辩论形式揭露百姓的冷淡，呼召他们敬畏耶和华并等候使者预备道路。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-39-reading" data-label="玛拉基书">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 神借圣道教导</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-39-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">玛1:6–14；3:1–5；4:5–6</p><p>失敬的献祭显出约中的关系受损。使者与洁净的应许要求百姓为主临到预备。</p></section>
+      <section id="book-39-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>先听文本自身的论证，再查验圣道怎样产生信心、纠正误解并养育教会。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-25"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 25</small></span></a><a href="study.html?path=forms#bc-7"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 7 条</small></span></a><a href="study.html?path=forms#dort-2-17"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第三／四项 17</small></span></a></div></section>
+    </div>
+  </details>
+</article></div></details>
+<details class="shelf-group" id="shelf-gospels" data-label="四福音书">
+<summary><h2><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#cross"/></svg> 四福音书</h2><span>4 卷</span></summary>
+<div class="shelf-list"><article class="shelf-book" id="book-40">
+  <header class="shelf-book-heading"><h3>马太福音 <span class="shelf-mnemonic" role="img" aria-label="博士见星寻访犹太人的王" title="博士见星寻访犹太人的王">⭐</span></h3><span class="shelf-era">耶稣事奉 · 1世纪前半 · 加利利 → 耶路撒冷</span><small data-no-scripture>28 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>耶稣是亚伯拉罕和大卫的子孙，成全旧约的弥赛亚君王。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>证明耶稣就是应许中的基督，并教导教会在天国权柄下生活和宣教。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-40-reading" data-label="马太福音">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 君王与永恒国度</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-40-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">太5:17–20；28:16–20</p><p>耶稣成全律法与先知，并差门徒教导万民。成全的主权与教会的门徒训练相接。</p></section>
+      <section id="book-40-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>以基督先知、祭司、君王的职分辨认历史王权中的应许、缺失和成全。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-12"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 12</small></span></a><a href="study.html?path=forms#bc-26"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 26 条</small></span></a><a href="study.html?path=forms#dort-0-7"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第一项 7</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-41">
+  <header class="shelf-book-heading"><h3>马可福音 <span class="shelf-mnemonic" role="img" aria-label="行动紧凑，受苦的仆人" title="行动紧凑，受苦的仆人">⚡</span></h3><span class="shelf-era">耶稣事奉 · 加利利 → 十架</span><small data-no-scripture>16 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>神的儿子以受苦仆人的道路显明国度。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>纠正只爱能力不明白十字架的门徒观，呼召读者背十字架跟从。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-41-reading" data-label="马可福音">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 中保、赎罪与接纳</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-41-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">可8:27–35；10:42–45</p><p>彼得认出基督之后，叙事立刻转向受难。赎价与十字架让门徒重新理解权柄和服事。</p></section>
+      <section id="book-41-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>把基督的位格、所献的祭和信徒所得的益处放在同一论证里。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-6"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 6</small></span></a><a href="study.html?path=forms#bc-21"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 21 条</small></span></a><a href="study.html?path=forms#dort-1-8"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第二项 8</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-42">
+  <header class="shelf-book-heading"><h3>路加福音 <span class="shelf-mnemonic" role="img" aria-label="救主怜悯被忽略的人" title="救主怜悯被忽略的人">🤲</span></h3><span class="shelf-era">耶稣事奉 · 赴耶路撒冷旅程</span><small data-no-scripture>24 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>救主为失丧者和万民而来。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>使读者知道所学之道确实可靠，并看见福音从以色列扩展到万民的根基。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-42-reading" data-label="路加福音">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 怜悯与传福音</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-42-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">路4:16–30；24:44–49</p><p>拿撒勒宣告恩典，复活主说明受难、复活、赦罪传向万邦。路加从应验读到对外见证。</p></section>
+      <section id="book-42-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>神施怜悯，也命教会向万民宣告福音的应许和悔改的呼召。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-7"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 7</small></span></a><a href="study.html?path=forms#bc-17"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 17 条</small></span></a><a href="study.html?path=forms#dort-1-5"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第二项 5</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-43">
+  <header class="shelf-book-heading"><h3>约翰福音 <span class="shelf-mnemonic" role="img" aria-label="道、生命与照亮人的真光" title="道、生命与照亮人的真光">💡</span></h3><span class="shelf-era">耶稣事奉 · 加利利／撒玛利亚／耶路撒冷</span><small data-no-scripture>21 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>道成肉身的神子赐生命，使人因信得生。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>明说目的：叫人信耶稣是基督、是神的儿子，并因祂的名得生命。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-43-reading" data-label="约翰福音">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三一神同施救恩</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-43-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">约1:14–18；20:24–31</p><p>神子成了肉身，复活的主唤起多马认信。神迹与见证一起引人因信得生命。</p></section>
+      <section id="book-43-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>从信仰的对象追到三一神的作为。父在基督里施恩，圣灵使人领受。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-8"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 8</small></span></a><a href="study.html?path=forms#bc-9"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 9 条</small></span></a><a href="study.html?path=forms#dort-0-7"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第一项 7</small></span></a></div></section>
+    </div>
+  </details>
+</article></div></details>
+<details class="shelf-group" id="shelf-acts" data-label="使徒行传">
+<summary><h2><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 使徒行传</h2><span>1 卷</span></summary>
+<div class="shelf-list"><article class="shelf-book" id="book-44">
+  <header class="shelf-book-heading"><h3>使徒行传 <span class="shelf-mnemonic" role="img" aria-label="见证从耶路撒冷向外扩展" title="见证从耶路撒冷向外扩展">🧭</span></h3><span class="shelf-era">复活升天后 · 耶路撒冷 → 罗马</span><small data-no-scripture>28 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>复活升天的基督借圣灵扩展福音到地极。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>证明福音扩展到外邦是神计划，不是偏离以色列信仰；也坚固教会在逼迫中作见证。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-44-reading" data-label="使徒行传">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 福音临到万民</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-44-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">徒1:8；10:34–48；15:6–21</p><p>圣灵推动见证越过地域与族群。哥尼流与耶路撒冷会议让读者看见外邦人怎样同蒙恩典。</p></section>
+      <section id="book-44-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>神借公开宣讲召聚百姓。宣讲所及与救恩生效各有信条依据。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-31"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 31</small></span></a><a href="study.html?path=forms#bc-29"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 29 条</small></span></a><a href="study.html?path=forms#dort-1-5"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第二项 5</small></span></a></div></section>
+    </div>
+  </details>
+</article></div></details>
+<details class="shelf-group" id="shelf-paul" data-label="保罗书信">
+<summary><h2><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 保罗书信</h2><span>13 卷</span></summary>
+<div class="shelf-list"><article class="shelf-book" id="book-45">
+  <header class="shelf-book-heading"><h3>罗马书 <span class="shelf-mnemonic" role="img" aria-label="神把义算给信的人" title="神把义算给信的人">🧾</span></h3><span class="shelf-era">约公元50年代后期 · 罗马教会</span><small data-no-scripture>16 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>神的义在福音中显明：罪人唯独因信称义，并在基督里得新生命。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>清楚说明他所传的福音，建立教会在恩典中的合一与顺服。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-45-reading" data-label="罗马书">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 因信称义</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-45-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">罗3:21–26；6:1–11；12:1–2</p><p>基督的救赎使称义成为白白恩典。与基督同死同活又带来服事神的生活，展示恩典的次序。</p></section>
+      <section id="book-45-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>神因基督的义接纳罪人，信心领受基督，善行由新生命结出。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-23"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 23</small></span></a><a href="study.html?path=forms#bc-22"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 22 条</small></span></a><a href="study.html?path=forms#dort-0-9"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第一项 9</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-46">
+  <header class="shelf-book-heading"><h3>哥林多前书 <span class="shelf-mnemonic" role="img" aria-label="一个身体，有不同的恩赐" title="一个身体，有不同的恩赐">🧩</span></h3><span class="shelf-era">约公元50年代 · 希腊哥林多</span><small data-no-scripture>16 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>十字架的智慧纠正混乱教会的骄傲、分裂和滥用自由。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>回应教会来信和报告，用十字架重新塑造共同体生活。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-46-reading" data-label="哥林多前书">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 神召聚一群百姓</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-46-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">林前8:1–13；12:12–27</p><p>偶像祭物和身体比喻都检验知识如何使用。成熟的自由会顾念弟兄，并让恩赐服事全体。</p></section>
+      <section id="book-46-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>神的拯救使人同属基督。以福音、圣礼和彼此责任查验今日的群体生活。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-21"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 21</small></span></a><a href="study.html?path=forms#bc-27"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 27 条</small></span></a><a href="study.html?path=forms#dort-2-17"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第三／四项 17</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-47">
+  <header class="shelf-book-heading"><h3>哥林多后书 <span class="shelf-mnemonic" role="img" aria-label="瓦器里的宝贝显出神的能力" title="瓦器里的宝贝显出神的能力">🪔</span></h3><span class="shelf-era">约公元50年代 · 哥林多关系危机</span><small data-no-scripture>13 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>使徒职分在软弱、苦难和真诚中显明基督能力。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>为真实使徒职分辩护，劝教会和好、奉献，并分辨属灵权威。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-47-reading" data-label="哥林多后书">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 软弱中的服事</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-47-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">林后4:7–18；12:7–10</p><p>瓦器、苦难与能力同在，保罗以此说明使徒服事为何指向基督。教会可据此反省自己衡量服事的标准。</p></section>
+      <section id="book-47-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>以圣道和神所用的途径衡量教会服事，同时把能力和功效归给神。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-25"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 25</small></span></a><a href="study.html?path=forms#bc-30"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 30 条</small></span></a><a href="study.html?path=forms#dort-2-17"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第三／四项 17</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-48">
+  <header class="shelf-book-heading"><h3>加拉太书 <span class="shelf-mnemonic" role="img" aria-label="基督释放人进入自由" title="基督释放人进入自由">🔓</span></h3><span class="shelf-era">1世纪中期 · 加拉太众教会</span><small data-no-scripture>6 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>称义唯独因信，不靠律法行为；自由在圣灵中结出爱。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>阻止教会把基督的充足性与人的功劳混合，维护因信称义。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-48-reading" data-label="加拉太书">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 因信称义</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-48-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">加3:6–14；5:13–26</p><p>亚伯拉罕所得的福在基督里临到外邦。因信得灵也带来爱中服事，展示福音自由的方向。</p></section>
+      <section id="book-48-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>神因基督的义接纳罪人，信心领受基督，善行由新生命结出。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-23"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 23</small></span></a><a href="study.html?path=forms#bc-22"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 22 条</small></span></a><a href="study.html?path=forms#dort-0-9"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第一项 9</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-49">
+  <header class="shelf-book-heading"><h3>以弗所书 <span class="shelf-mnemonic" role="img" aria-label="在主里穿戴神的全副军装" title="在主里穿戴神的全副军装">🛡️</span></h3><span class="shelf-era">1世纪 · 囚禁书信／小亚细亚</span><small data-no-scripture>6 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>神在基督里拣选并建造合一的新群体。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>使教会认识自己的属天身份，并活出与蒙召恩相称的生活。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-49-reading" data-label="以弗所书">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 神召聚一群百姓</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-49-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">弗2:11–22；4:1–16</p><p>基督拆除隔墙，把两下造为一个新人。合一的事实施行在各尽其职、用爱彼此建造的群体里。</p></section>
+      <section id="book-49-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>神的拯救使人同属基督。以福音、圣礼和彼此责任查验今日的群体生活。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-21"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 21</small></span></a><a href="study.html?path=forms#bc-27"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 27 条</small></span></a><a href="study.html?path=forms#dort-2-17"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第三／四项 17</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-50">
+  <header class="shelf-book-heading"><h3>腓立比书 <span class="shelf-mnemonic" role="img" aria-label="捆锁中仍因主喜乐" title="捆锁中仍因主喜乐">😊</span></h3><span class="shelf-era">1世纪 · 囚禁书信／马其顿腓立比</span><small data-no-scripture>4 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>在基督里的喜乐来自以基督为至宝和效法祂的谦卑。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>感谢馈送，报告处境，劝勉合一、谦卑、喜乐和警惕律法主义。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-50-reading" data-label="腓立比书">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 在患难中持守</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-50-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">腓2:5–11；3:7–14</p><p>基督的降卑和升高塑造教会关系。保罗重新评估从前的资历，说明何为以认识基督为至宝。</p></section>
+      <section id="book-50-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>从神所成就的救恩读信徒的忍耐，并看神怎样用劝勉与祷告扶持人。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-1"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 1</small></span></a><a href="study.html?path=forms#bc-13"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 13 条</small></span></a><a href="study.html?path=forms#dort-3-14"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第五项 14</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-51">
+  <header class="shelf-book-heading"><h3>歌罗西书 <span class="shelf-mnemonic" role="img" aria-label="万有靠基督而立" title="万有靠基督而立">🌌</span></h3><span class="shelf-era">1世纪 · 囚禁书信／小亚细亚歌罗西</span><small data-no-scripture>4 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>基督在创造和救赎中居首位，祂的丰盛足以胜过一切异端。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>坚固信徒在基督里的充足性，拒绝额外属灵秘诀。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-51-reading" data-label="歌罗西书">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三一神同施救恩</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-51-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">西1:15–20；2:6–15</p><p>创造与和好都以基督为中心。他的丰盛使读者可以判断附加的宗教要求能否支配良心。</p></section>
+      <section id="book-51-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>从信仰的对象追到三一神的作为。父在基督里施恩，圣灵使人领受。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-8"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 8</small></span></a><a href="study.html?path=forms#bc-9"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 9 条</small></span></a><a href="study.html?path=forms#dort-0-7"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第一项 7</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-52">
+  <header class="shelf-book-heading"><h3>帖撒罗尼迦前书 <span class="shelf-mnemonic" role="img" aria-label="主再临时的号筒与复活盼望" title="主再临时的号筒与复活盼望">📯</span></h3><span class="shelf-era">约公元50年代初 · 马其顿帖撒罗尼迦</span><small data-no-scripture>5 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>新信徒在逼迫中以圣洁、爱和主再来盼望站立。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>坚固他们的信心，补足关于圣洁和已死信徒复活的教导。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-52-reading" data-label="帖撒罗尼迦前书">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 保守、复活与成全</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-52-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">帖前4:13–18；5:1–11</p><p>主再来的应许安慰为亡者悲伤的人，也呼召会众清醒。盼望因此兼有安慰和警醒。</p></section>
+      <section id="book-52-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>信徒按神的应许等候身体得赎，并在试炼中持守福音。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-22"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 22</small></span></a><a href="study.html?path=forms#bc-37"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 37 条</small></span></a><a href="study.html?path=forms#dort-3-8"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第五项 8</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-53">
+  <header class="shelf-book-heading"><h3>帖撒罗尼迦后书 <span class="shelf-mnemonic" role="img" aria-label="等候主也安静尽职作工" title="等候主也安静尽职作工">🧰</span></h3><span class="shelf-era">1世纪中期 · 同城教会后续问题</span><small data-no-scripture>3 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>纠正对主日的混乱，坚固受逼迫教会忍耐到底。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>澄清主再来前的事，责备闲懒，安慰受苦者。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-53-reading" data-label="帖撒罗尼迦后书">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 保守、复活与成全</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-53-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">帖后2:1–3；3:6–13</p><p>对末日传言的安定与劝人安静作工并列。忠心等候可在普通职责中被看见。</p></section>
+      <section id="book-53-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>信徒按神的应许等候身体得赎，并在试炼中持守福音。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-22"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 22</small></span></a><a href="study.html?path=forms#bc-37"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 37 条</small></span></a><a href="study.html?path=forms#dort-3-8"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第五项 8</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-54">
+  <header class="shelf-book-heading"><h3>提摩太前书 <span class="shelf-mnemonic" role="img" aria-label="神家中的教导与秩序" title="神家中的教导与秩序">🏠</span></h3><span class="shelf-era">1世纪 · 提摩太在以弗所</span><small data-no-scripture>6 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>纯正教义必须塑造教会敬拜、治理与牧养秩序。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>教导人知道在神家中当怎样行，并保护教会免受错谬教训。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-54-reading" data-label="提摩太前书">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 教导与职分</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-54-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">提前3:14–16；6:6–19</p><p>教会秩序围绕对基督的公开认信。敬虔、知足与慷慨让认信成为可见的群体生活。</p></section>
+      <section id="book-54-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>教会用圣道、职分与牧养使公共告白成为可见实践。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-31"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 31</small></span></a><a href="study.html?path=forms#bc-30"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 30 条</small></span></a><a href="study.html?path=forms#dort-2-17"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第三／四项 17</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-55">
+  <header class="shelf-book-heading"><h3>提摩太后书 <span class="shelf-mnemonic" role="img" aria-label="把所领受的恩赐再挑旺" title="把所领受的恩赐再挑旺">🔥</span></h3><span class="shelf-era">1世纪 · 保罗拘押中的托付</span><small data-no-scripture>4 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>在末世艰难中持守圣经、忍受苦难、忠心传道。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>鼓励提摩太不要以福音为耻，忠心传承真道。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-55-reading" data-label="提摩太后书">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 神借圣道教导</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-55-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">提后2:1–13；3:14–17</p><p>保罗所托付的教训须交给能继续教导的人。神所默示的圣经塑造事奉者面对苦难仍忠心。</p></section>
+      <section id="book-55-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>先听文本自身的论证，再查验圣道怎样产生信心、纠正误解并养育教会。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-25"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 25</small></span></a><a href="study.html?path=forms#bc-7"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 7 条</small></span></a><a href="study.html?path=forms#dort-2-17"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第三／四项 17</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-56">
+  <header class="shelf-book-heading"><h3>提多书 <span class="shelf-mnemonic" role="img" aria-label="健全教训与善行相连" title="健全教训与善行相连">🧵</span></h3><span class="shelf-era">1世纪 · 克里特岛</span><small data-no-scripture>3 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>纯正教义产生敬虔生活和善行见证。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>整顿教会，使各年龄和身份的人活出与福音相称的生活。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-56-reading" data-label="提多书">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 恩典训练新人</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-56-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">多2:11–14；3:3–8</p><p>显明的恩典一面救人，一面训练人。圣灵更新与殷勤善工一起表明教会见证的原动力。</p></section>
+      <section id="book-56-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>拣选与重生出于神，并在信徒的勤勉、善行和教会见证中结出果子。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-32"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 32</small></span></a><a href="study.html?path=forms#bc-24"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 24 条</small></span></a><a href="study.html?path=forms#dort-0-12"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第一项 12</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-57">
+  <header class="shelf-book-heading"><h3>腓利门书 <span class="shelf-mnemonic" role="img" aria-label="在主里接纳阿尼西母" title="在主里接纳阿尼西母">🤝</span></h3><span class="shelf-era">1世纪 · 囚禁书信／家中教会</span><small data-no-scripture>1 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>福音更新人际关系，使奴仆与主人在基督里成为弟兄。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>请求腓利门接纳阿尼西母，不再只当奴仆，而当亲爱弟兄。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-57-reading" data-label="腓利门书">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 神召聚一群百姓</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-57-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">门1:8–21</p><p>保罗以福音中的弟兄关系请求接纳阿尼西母，也愿承担亏欠。恩典在一段真实关系中改变接纳人的方式。</p></section>
+      <section id="book-57-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>神的拯救使人同属基督。以福音、圣礼和彼此责任查验今日的群体生活。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-21"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 21</small></span></a><a href="study.html?path=forms#bc-27"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 27 条</small></span></a><a href="study.html?path=forms#dort-2-17"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第三／四项 17</small></span></a></div></section>
+    </div>
+  </details>
+</article></div></details>
+<details class="shelf-group" id="shelf-general" data-label="普通书信">
+<summary><h2><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 普通书信</h2><span>8 卷</span></summary>
+<div class="shelf-list"><article class="shelf-book" id="book-58">
+  <header class="shelf-book-heading"><h3>希伯来书 <span class="shelf-mnemonic" role="img" aria-label="大祭司基督一次献祭" title="大祭司基督一次献祭">🩸</span></h3><span class="shelf-era">1世纪 · 疲惫与受压的信徒</span><small data-no-scripture>13 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>基督超越旧约一切预表，成就更美之约与一次永远的献祭。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>警戒他们不可离弃基督，并鼓励凭信忍耐到底。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-58-reading" data-label="希伯来书">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 中保、赎罪与接纳</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-58-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">来4:14–16；10:19–25</p><p>大祭司的代求与一次所成全的献祭给信徒进到神面前的把握。群体据此彼此劝勉，持定指望。</p></section>
+      <section id="book-58-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>把基督的位格、所献的祭和信徒所得的益处放在同一论证里。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-6"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 6</small></span></a><a href="study.html?path=forms#bc-21"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 21 条</small></span></a><a href="study.html?path=forms#dort-1-8"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第二项 8</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-59">
+  <header class="shelf-book-heading"><h3>雅各书 <span class="shelf-mnemonic" role="img" aria-label="听道如照镜，还要行出来" title="听道如照镜，还要行出来">🪞</span></h3><span class="shelf-era">1世纪 · 散住群体</span><small data-no-scripture>5 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>真实信心必在行为、言语、忍耐和怜悯中显明。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>劝勉受试炼信徒活出完整成熟的智慧生活。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-59-reading" data-label="雅各书">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 活的信心</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-59-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">雅1:22–27；2:14–26</p><p>雅各检验声称有信心却对缺乏者袖手的人。亚伯拉罕的行为让信心的真实可见。</p></section>
+      <section id="book-59-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>分辨归算的义与活信心的果子，再用对邻舍的行动检查告白是否真实。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-24"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 24</small></span></a><a href="study.html?path=forms#bc-24"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 24 条</small></span></a><a href="study.html?path=forms#dort-3-12"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第五项 12</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-60">
+  <header class="shelf-book-heading"><h3>彼得前书 <span class="shelf-mnemonic" role="img" aria-label="信徒像活石被建造成灵宫" title="信徒像活石被建造成灵宫">🪨</span></h3><span class="shelf-era">1世纪 · 小亚细亚五地区</span><small data-no-scripture>5 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>寄居受苦的信徒因基督复活有活泼盼望。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>坚固他们在苦难中不羞耻、不报复，反而行善荣耀神。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-60-reading" data-label="彼得前书">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 神召聚一群百姓</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-60-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">彼前2:9–12；4:12–19</p><p>寄居者的身份与受苦中的善行相接。蒙召的群体在他人误解中仍用可见的生活见证神。</p></section>
+      <section id="book-60-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>神的拯救使人同属基督。以福音、圣礼和彼此责任查验今日的群体生活。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-21"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 21</small></span></a><a href="study.html?path=forms#bc-27"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 27 条</small></span></a><a href="study.html?path=forms#dort-2-17"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第三／四项 17</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-61">
+  <header class="shelf-book-heading"><h3>彼得后书 <span class="shelf-mnemonic" role="img" aria-label="辨明假教师，坚守使徒见证" title="辨明假教师，坚守使徒见证">🔍</span></h3><span class="shelf-era">1世纪 · 假师傅与再来争议</span><small data-no-scripture>3 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>在假教师与主再来被讥诮中，信徒要在恩典和知识上长进。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>提醒信徒记念真道，防备错谬，等候新天新地。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-61-reading" data-label="彼得后书">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 神借圣道教导</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-61-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">彼后1:16–21；3:8–14</p><p>使徒见证和先知的话给会众判断异说的根基。神宽容等待使人今天追求圣洁与和平。</p></section>
+      <section id="book-61-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>先听文本自身的论证，再查验圣道怎样产生信心、纠正误解并养育教会。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-25"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 25</small></span></a><a href="study.html?path=forms#bc-7"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 7 条</small></span></a><a href="study.html?path=forms#dort-2-17"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第三／四项 17</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-62">
+  <header class="shelf-book-heading"><h3>约翰一书 <span class="shelf-mnemonic" role="img" aria-label="神就是爱，信徒彼此相爱" title="神就是爱，信徒彼此相爱">❤️</span></h3><span class="shelf-era">1世纪后期 · 群体分裂</span><small data-no-scripture>5 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>真生命在道成肉身的基督里显明，并以真理、顺服和爱作确据。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>使信徒知道自己有永生，并分辨真信仰与假属灵。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-62-reading" data-label="约翰一书">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三一神同施救恩</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-62-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">约壹1:5–10；4:7–12</p><p>神的光使认罪成为相交的一部分。神在子里先施爱，使弟兄相爱成为可辨认的回应。</p></section>
+      <section id="book-62-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>从信仰的对象追到三一神的作为。父在基督里施恩，圣灵使人领受。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-8"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 8</small></span></a><a href="study.html?path=forms#bc-9"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 9 条</small></span></a><a href="study.html?path=forms#dort-0-7"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第一项 7</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-63">
+  <header class="shelf-book-heading"><h3>约翰二书 <span class="shelf-mnemonic" role="img" aria-label="在真理与爱中辨别接待" title="在真理与爱中辨别接待">🚪</span></h3><span class="shelf-era">1世纪后期 · 巡回教导网络</span><small data-no-scripture>1 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>在真理中相爱，也在爱中守住真理边界。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>劝勉信徒彼此相爱，同时拒绝接待否认基督道成肉身的假教师。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-63-reading" data-label="约翰二书">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 神借圣道教导</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-63-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">约贰1:4–11</p><p>在真理中行与彼此相爱相随。约翰要求具体辨别传讲者是否持守基督成肉身的教训。</p></section>
+      <section id="book-63-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>先听文本自身的论证，再查验圣道怎样产生信心、纠正误解并养育教会。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-25"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 25</small></span></a><a href="study.html?path=forms#bc-7"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 7 条</small></span></a><a href="study.html?path=forms#dort-2-17"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第三／四项 17</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-64">
+  <header class="shelf-book-heading"><h3>约翰三书 <span class="shelf-mnemonic" role="img" aria-label="接待并支持为主出外的人" title="接待并支持为主出外的人">🪑</span></h3><span class="shelf-era">1世纪后期 · 家中教会／接待网络</span><small data-no-scripture>1 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>为真理同工，需要接待忠心工人并拒绝专权。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>鼓励为真理作工的接待，并纠正骄傲掌权。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-64-reading" data-label="约翰三书">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 神召聚一群百姓</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-64-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">约叁1:5–12</p><p>该犹接待传道人，丢特腓则借地位拒绝人。两种行为让教会看见接待怎样支持真理。</p></section>
+      <section id="book-64-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>神的拯救使人同属基督。以福音、圣礼和彼此责任查验今日的群体生活。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-21"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 21</small></span></a><a href="study.html?path=forms#bc-27"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 27 条</small></span></a><a href="study.html?path=forms#dort-2-17"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第三／四项 17</small></span></a></div></section>
+    </div>
+  </details>
+</article>
+<article class="shelf-book" id="book-65">
+  <header class="shelf-book-heading"><h3>犹大书 <span class="shelf-mnemonic" role="img" aria-label="为一次交付圣徒的信仰争辩" title="为一次交付圣徒的信仰争辩">🚧</span></h3><span class="shelf-era">1世纪 · 假教训渗入群体</span><small data-no-scripture>1 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>为一次交付圣徒的真道竭力争辩。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>呼召信徒记念使徒警告，在真道上自建，怜悯动摇者。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-65-reading" data-label="犹大书">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 神借圣道教导</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-65-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">犹1:20–25</p><p>为信仰争辩包括在圣灵里祷告、怜悯疑惑者。结尾的颂赞把人的持守放在神保守之下。</p></section>
+      <section id="book-65-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>先听文本自身的论证，再查验圣道怎样产生信心、纠正误解并养育教会。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-25"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 25</small></span></a><a href="study.html?path=forms#bc-7"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 7 条</small></span></a><a href="study.html?path=forms#dort-2-17"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第三／四项 17</small></span></a></div></section>
+    </div>
+  </details>
+</article></div></details>
+<details class="shelf-group" id="shelf-revelation" data-label="启示录">
+<summary><h2><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#memory"/></svg> 启示录</h2><span>1 卷</span></summary>
+<div class="shelf-list"><article class="shelf-book" id="book-66">
+  <header class="shelf-book-heading"><h3>启示录 <span class="shelf-mnemonic" role="img" aria-label="羔羊得胜与新创造" title="羔羊得胜与新创造">🐑</span></h3><span class="shelf-era">1世纪 · 拔摩／亚细亚七教会</span><small data-no-scripture>22 章</small></header>
+  <div class="shelf-synopsis">
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg> 主旨</h4><p>被杀的羔羊掌权，审判邪恶，更新万有。</p></section>
+    <section><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#mail"/></svg> 为何写</h4><p>揭开历史背后的属灵真实，使教会在帝国压力下忠心见证羔羊。</p></section>
+  </div>
+  <details class="shelf-book-depth" id="book-66-reading" data-label="启示录">
+    <summary><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 保守、复活与成全</summary>
+    <div class="shelf-depth-grid">
+      <section id="book-66-turn"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#route"/></svg> 经文转折</h4><p class="shelf-ref">启5:6–14；21:1–5</p><p>被杀的羔羊配受敬拜，结局是神与人同住。读争战和审判时，以羔羊怎样得胜及这结局来定方向。</p></section>
+      <section id="book-66-forms"><h4><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg> 三信条对读</h4><p>信徒按神的应许等候身体得赎，并在试炼中持守福音。</p><div class="shelf-form-links"><a href="study.html?path=forms#hc-22"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg><span>海德堡要理问答<small>主日 22</small></span></a><a href="study.html?path=forms#bc-37"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg><span>比利时信条<small>第 37 条</small></span></a><a href="study.html?path=forms#dort-3-8"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><span>多特信经<small>第五项 8</small></span></a></div></section>
+    </div>
+  </details>
+</article></div></details>
+<!-- /SHELF -->
+</section>
+<section class="forms-desk" id="forms-desk" aria-labelledby="desk-title">
+<h2 id="desk-title">三项联合信条</h2>
+<p>从经文提出问题，再读教理、公开告白与争议裁决各自的依据。</p>
+<div class="forms-deck">
+<article><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#lamp"/></svg><h3>海德堡要理问答 · 教导</h3><p>1563 年普法尔茨。问答让罪苦、拯救和感恩成为可在主日及家庭中反复学习的秩序。罪人如何在基督里得安慰？</p><a href="study.html?path=forms#heidelberg">读 52 主日 →</a></article>
+<article><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#scroll"/></svg><h3>比利时信条 · 告白</h3><p>1561 年南尼德兰。受逼迫的教会向公众说明所信，从神的启示讲到教会的秩序与盼望。教会怎样公开陈明共同信仰？</p><a href="study.html?path=forms#belgic">读 37 条 →</a></article>
+<article><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg><h3>多特信经 · 辨明</h3><p>1618–1619 年多德雷赫特。国际会议回应有关拣选、赎罪、归正与持守的争议。恩典怎样从开始直到终结？</p><a href="study.html?path=forms#dort">读正论与驳误 →</a></article>
+</div>
+</section>
 <div class="hub-hero">
 <div class="hub-intro">
 <p class="hub-eyebrow"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#compass"/></svg> 欧陆改革宗研读</p>
 <h1>归属于基督</h1>
-<p>从整本圣经出发，读懂三项联合信条如何教导信徒、凝聚教会，并在争议中辨明恩典。</p>
+<p>从经文到信条，追踪创造、救赎与成全。</p>
 <div class="hub-actions">
 <a class="hub-primary" href="journey.html">沿救赎主线对读 <svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#arrow"/></svg></a>
 <a class="hub-secondary" href="study.html?path=bible#overview">查看完整纲要</a>
@@ -45,7 +1025,7 @@
 <div><h2 id="resources-title">原典书架</h2><p>按版本阅读，按主题复习。</p></div>
 <div class="hub-sources"><a href="cci.html#official"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#book"/></svg>六份线上原文</a><a href="study.html?path=practice#cleanEdition"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#memory"/></svg>三份信经洁净版</a><a href="courses.html"><svg class="gt-icon" aria-hidden="true"><use href="gt-icons.svg#layers"/></svg>三套研读讲义</a></div>
 </section>
-<footer id="pageEnd"><a href="./">GTstudy 研读首页</a><small>2026.12.03 · v1.9.0</small></footer>
+<footer id="pageEnd"><a href="./">GTstudy 研读首页</a><small>2026.12.03 · v2.0.0</small></footer>
 </main>
 <nav class="edition-dock gt-side-dock hub-dock" aria-label="快捷导航"><details><summary data-gt-glyph="dots" aria-label="打开快捷导航">⋮</summary><div><button type="button" data-gt-glyph="back" data-gt-action="back" aria-label="后退" title="后退">←</button><button type="button" data-gt-glyph="forward" data-gt-action="forward" aria-label="前进" title="前进">→</button><button type="button" data-gt-glyph="top" data-gt-action="top" aria-label="到顶部" title="到顶部">↑</button><button type="button" data-gt-glyph="bottom" data-gt-action="bottom" aria-label="到底部" title="到底部">↓</button></div></details></nav>
 </body>
