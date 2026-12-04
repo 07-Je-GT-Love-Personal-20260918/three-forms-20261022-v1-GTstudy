@@ -1,12 +1,12 @@
 # 归属于基督 · 三项联合信条研读
 
-**主题：三项联合信条｜时间：2026-12-03（Asia/Taipei）｜版本：v2.1.0｜标识：三项联合信条-20261203-v2.1.0-GTstudy**
+**主题：三项联合信条｜时间：2026-12-04（Asia/Taipei）｜版本：v2.1.1｜标识：三项联合信条-20261204-v2.1.1-GTstudy**
 
 ## 公开访问
 
 - GitHub Pages：https://07-je-gt-love-personal-20260918.github.io/three-forms-20261022-v1-GTstudy/
-- Surge：https://three-forms-20261203-v210-gtstudy.surge.sh
-- Vercel：https://three-forms-20261203-v210-gtstudy.vercel.app
+- Surge：https://three-forms-20261204-v211-gtstudy.surge.sh
+- Vercel：https://three-forms-20261204-v211-gtstudy.vercel.app
 - 源码：https://github.com/07-Je-GT-Love-Personal-20260918/three-forms-20261022-v1-GTstudy
 
 ## 内容与范围
@@ -37,9 +37,9 @@ python -m http.server 8765 --directory dist
 
 - GitHub Pages：推送main后由GitHub Actions发布dist。仓库Pages的构建来源设置为GitHub Actions。
 - Vercel：本版通过已登录的CLI将dist发布至生产环境。旧域名可在本目录运行 `vercel deploy dist --prod --yes --scope abners-projects-6f97a189` 更新；本版公开域名的发布流程见下方 v1.2.0 更新记录。本版没有承诺或配置Vercel Git自动部署。
-- Surge：使用已有登录会话运行 `surge ./dist three-forms-20261203-v210-gtstudy.surge.sh`。后续版本可更换域名版本号。
+- Surge：使用已有登录会话运行 `surge ./dist three-forms-20261204-v211-gtstudy.surge.sh`。后续版本可更换域名版本号。
 - 密钥、密码及登录状态由各平台的登录机制管理。
-- 恢复：切换到版本标签 `v1.0.0-20261022`，检查后重新部署dist。本版恢复标签为 `v2.1.0-20261203`。更新前快照保留在 `v2.0.0-20261203`，旧版 Surge 与 Vercel 的版本域名含 `v200`。版本更新时修改README、网页版本标记并新增标签。
+- 恢复：切换到版本标签 `v1.0.0-20261022`，检查后重新部署dist。本版恢复标签为 `v2.1.1-20261204`。上版快照为 `v2.1.0-20261203`，重构前的版本为 `v2.0.0-20261203`。版本更新时修改README、网页版本标记并新增标签。
 
 ## v1.1 使用方法与维护
 
@@ -53,6 +53,11 @@ python -m http.server 8765 --directory dist
 - 保留原有三个访问地址，避免书签失效；URL里的20261022/v1为项目创建标识，页面内标识和Git标签表达当前发布版本。
 
 ## 更新记录
+
+### v2.1.1 · 2026-12-04
+
+- 将《多特信经》57 条中的重复经文出处从正文移除，按 CCI 原页保留为单独脚注。问答、条文、错谬反驳和三个信经的正文读法维持不变。
+- 继续在首页直接阅读三项联合信条。公开站点、当前版本及旧版还原方法见上方。
 
 ### v2.1.0 · 2026-12-03
 

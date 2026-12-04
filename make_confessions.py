@@ -94,6 +94,8 @@ def render_dort(data):
         items = []
         for row in articles:
             n = row["number"]
+            footer = "\n\n" + "\n\n".join("- " + ref for ref in row["refs"])
+            assert not row["refs"] or not row["text"].rstrip().endswith(footer), row["url"]
             links = origin(row["url"])
             if n < len(articles):
                 links += lens(f"dort-{group - 1}-{n}")
